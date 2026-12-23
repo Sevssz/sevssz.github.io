@@ -1,0 +1,695 @@
+{
+  "checkedOn": "2026-12-24",
+  "venues": {
+    "eck": {
+      "name": "Ełckie Centrum Kultury",
+      "lng": 22.34634,
+      "lat": 53.82097
+    },
+    "mhe": {
+      "name": "Muzeum Historyczne w Ełku",
+      "lng": 22.36342,
+      "lat": 53.82626
+    },
+    "jp2": {
+      "name": "Plac Jana Pawła II",
+      "lng": 22.3569,
+      "lat": 53.81811
+    },
+    "ryd": {
+      "name": "Hotel Rydzewski",
+      "lng": 22.35559,
+      "lat": 53.82333
+    },
+    "wie": {
+      "name": "Restauracja Między Wierszami",
+      "lng": 22.34744,
+      "lat": 53.81921
+    },
+    "hala": {
+      "name": "Hala MOSiR",
+      "lng": 22.34993,
+      "lat": 53.80075
+    },
+    "park": {
+      "name": "Ulica Parkowa",
+      "lng": 22.35489,
+      "lat": 53.81761
+    },
+    "malinowka": {
+      "name": "Malinówka Wielka",
+      "lng": 22.30857,
+      "lat": 53.90083
+    }
+  },
+  "events": [
+    {
+      "id": "jacwieskie-eldorado",
+      "title": "Jaćwieskie eldorado",
+      "categories": [
+        "wystawy"
+      ],
+      "from": "2026-12-12",
+      "to": "2027-02-28",
+      "hours": "wt.–nd. 9:30–16:30",
+      "place": "Muzeum Historyczne w Ełku",
+      "address": "ul. Wąski Tor 1, Ełk",
+      "venue": "mhe",
+      "free": true,
+      "description": "Wystawa archeologiczna wypożyczona z Suwałk. Opowiada o Jaćwingach i o tym, co znaleziono w ich grobach. W święta godziny otwarcia mogą być inne.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4356/wystawa-w-mhe-jacwieskie-eldorado"
+    },
+    {
+      "id": "linoryty-turkot",
+      "title": "Niezwykłe spotkania. Linoryty Marka Turkota",
+      "categories": [
+        "wystawy"
+      ],
+      "from": "2026-12-11",
+      "to": "2027-01-17",
+      "hours": "9:00–19:00",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Wystawa linorytów Marka Turkota w Ełckim Centrum Kultury.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4361/wystawa-linorytow-marka-turkota-niezwykle-spotkania",
+      "free": true
+    },
+    {
+      "id": "gala-sylwestrowa-2026",
+      "title": "Gala Sylwestrowa",
+      "categories": [
+        "koncerty",
+        "imprezy"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "21:00"
+        }
+      ],
+      "hours": "21:00–1:00",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "featured": true,
+      "description": "Sylwestrowy koncert w trzech częściach z udziałem kilkorga wykonawców. Prowadzi Jakub Gąsowski.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4366/gala-sylwestrowa"
+    },
+    {
+      "id": "sylwester-miejski-2026",
+      "title": "Sylwester Miejski",
+      "categories": [
+        "imprezy"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "23:00"
+        }
+      ],
+      "hours": "23:00–1:00",
+      "place": "Plac Jana Pawła II",
+      "address": "Ełk",
+      "venue": "jp2",
+      "free": true,
+      "featured": true,
+      "description": "Miejskie powitanie Nowego Roku z DJ-em na placu Jana Pawła II.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4368/sylwester-miejski-w-elku"
+    },
+    {
+      "id": "elcka-zmarzlina-2027",
+      "title": "Ełcka Zmarzlina 2027",
+      "categories": [
+        "sport"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "8:00"
+        }
+      ],
+      "hours": "start 8:00 (50 km), 10:00 (25 km)",
+      "place": "Malinówka Wielka 1",
+      "address": "Start i meta. Biuro zawodów: Ełk, ul. Kolbego 11",
+      "mapQuery": "Malinówka Wielka 1",
+      "description": "Zimowy marsz na orientację. Do wyboru dwie trasy: 50 i 25 kilometrów.",
+      "url": "https://mosir.elk.pl/imprezy/elcka-zmarzlina-2027-2/",
+      "venue": "malinowka"
+    },
+    {
+      "id": "koledy-od-serca-do-ucha",
+      "title": "Od serca do ucha. Kolędy, które łączą pokolenia",
+      "categories": [
+        "koncerty",
+        "tradycyjne"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "17:00"
+        }
+      ],
+      "hours": "17:00–18:30",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Kolędy w wykonaniu trzech chórów, młodzieżowych i seniorskich.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia"
+    },
+    {
+      "id": "gospelk-2027",
+      "title": "GospElk: Obietnica się spełniła",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-10",
+          "time": "17:00"
+        }
+      ],
+      "hours": "17:00–18:30",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Poświąteczny koncert chóru GospElk.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila"
+    },
+    {
+      "id": "jazz-meeting-nubiola",
+      "title": "Luis Nubiola & the Atlantic Collective",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-16",
+          "time": "19:00"
+        }
+      ],
+      "hours": "19:00–20:30",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "featured": true,
+      "description": "Koncert jazzowy z cyklu Jazz Meeting 2027.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027"
+    },
+    {
+      "id": "stara-nowa-pastoralka",
+      "title": "Stara-Nowa Pastorałka",
+      "categories": [
+        "teatr",
+        "tradycyjne"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-24",
+          "time": "18:00"
+        }
+      ],
+      "hours": "18:00–20:15",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Spektakl Teatru Klasyki Polskiej nawiązujący do tradycji jasełek. W trakcie jest przerwa.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej"
+    },
+    {
+      "id": "pucio-i-zima",
+      "title": "Pucio i zima",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-09",
+          "time": "11:00"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "11:00"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "12:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Film dla najmłodszych. Seans 9 stycznia odbywa się w ramach Poranka Filmowego dla Malucha.",
+      "url": "https://biletyna.pl/film/Pucio-i-zima-SDK/Elk"
+    },
+    {
+      "id": "odwilz",
+      "title": "Odwilż",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "17:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Seans filmowy w sali widowiskowej Ełckiego Centrum Kultury.",
+      "url": "https://biletyna.pl/film/Odwilz/Elk"
+    },
+    {
+      "id": "wiklinowy-maz",
+      "title": "Wiklinowy mąż",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-11",
+          "time": "19:15"
+        },
+        {
+          "date": "2027-01-13",
+          "time": "19:15"
+        },
+        {
+          "date": "2027-01-14",
+          "time": "19:15"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Seans filmowy w sali widowiskowej Ełckiego Centrum Kultury.",
+      "url": "https://biletyna.pl/film/Wiklinowy-maz/Elk"
+    },
+    {
+      "id": "piasecka-bagus",
+      "title": "Katarzyna Piasecka: BAGUS",
+      "categories": [
+        "standup"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-12",
+          "time": "18:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Program stand-upowy Katarzyny Piaseckiej.",
+      "url": "https://biletyna.pl/stand-up/Katarzyna-Piasecka/BAGUS/Elk"
+    },
+    {
+      "id": "kabaret-smile-contra",
+      "title": "Kabaret Smile: CONTRA",
+      "categories": [
+        "teatr"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-23",
+          "time": "18:00"
+        }
+      ],
+      "place": "Hala MOSiR",
+      "address": "ul. Kolbego 11, Ełk",
+      "venue": "hala",
+      "description": "Program kabaretowy „CONTRA” w hali MOSiR.",
+      "url": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Elk"
+    },
+    {
+      "id": "policz-sie-z-cukrzyca",
+      "title": "Policz się z cukrzycą (WOŚP)",
+      "categories": [
+        "sport"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-31"
+        }
+      ],
+      "place": "Miejsce do ustalenia",
+      "address": "Ełk",
+      "placeUnknown": true,
+      "description": "Sportowe wydarzenie towarzyszące finałowi WOŚP, z kalendarza MOSiR.",
+      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+    },
+    {
+      "id": "wieczor-burleski",
+      "title": "Walentynkowy Wieczór Burleski (Rose de Noir)",
+      "categories": [
+        "imprezy"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-11",
+          "time": "20:00"
+        }
+      ],
+      "place": "Restauracja Między Wierszami",
+      "address": "ul. Nadjeziorna 2G, Ełk",
+      "venue": "wie",
+      "description": "Walentynkowy pokaz burleski w restauracji. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go w restauracji.",
+      "url": "https://elkogloszenia.pl/wydarzenia/230508/burleska-by-rose-de-noir-w-restauracji-miedzy-wierszami"
+    },
+    {
+      "id": "jazz-meeting-myrczek",
+      "title": "Wojciech Myrczek: Nowy Śpiewnik Komedy",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-12",
+          "time": "19:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Wokalny koncert jazzowy z cyklu Jazz Meeting 2027.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy"
+    },
+    {
+      "id": "meskie-brzmienia",
+      "title": "Męskie Brzmienia",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-14",
+          "time": "15:00"
+        },
+        {
+          "date": "2027-02-14",
+          "time": "18:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Koncert w Ełckim Centrum Kultury. Tego dnia są dwa wejścia.",
+      "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk"
+    },
+    {
+      "id": "kapiel-dla-odwaznych",
+      "title": "XX Kąpiel dla odważnych / Winter Rope Ełk",
+      "categories": [
+        "sport"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-14"
+        }
+      ],
+      "place": "Miejsce do ustalenia",
+      "address": "Ełk",
+      "placeUnknown": true,
+      "description": "Zimowa kąpiel dla odważnych, z kalendarza MOSiR.",
+      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+    },
+    {
+      "id": "plywanie-zimowe",
+      "title": "Pływanie zimowe",
+      "categories": [
+        "sport"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-27"
+        }
+      ],
+      "place": "Miejsce do ustalenia",
+      "address": "Ełk",
+      "placeUnknown": true,
+      "description": "Zimowe pływanie, z kalendarza MOSiR.",
+      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+    },
+    {
+      "id": "tropem-wilczym",
+      "title": "Tropem Wilczym",
+      "categories": [
+        "sport"
+      ],
+      "dates": [
+        {
+          "date": "2027-02-28"
+        }
+      ],
+      "place": "Ulica Parkowa",
+      "address": "Ełk",
+      "venue": "park",
+      "description": "Bieg z kalendarza MOSiR.",
+      "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/"
+    },
+    {
+      "id": "mamma-mia-2",
+      "title": "Mamma Mia 2",
+      "categories": [
+        "teatr",
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-03-06",
+          "time": "20:00"
+        }
+      ],
+      "place": "Hotel Rydzewski",
+      "address": "ul. Armii Krajowej 32, Ełk",
+      "venue": "ryd",
+      "description": "Muzyczny spektakl w Hotelu Rydzewski.",
+      "url": "https://biletyna.pl/spektakl/Mamma-Mia-2/Elk"
+    },
+    {
+      "id": "niewiadomski-oczarowanie",
+      "title": "Mirosław Niewiadomski: Oczarowanie",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-03-09",
+          "time": "19:00"
+        }
+      ],
+      "place": "Hotel Rydzewski",
+      "address": "ul. Armii Krajowej 32, Ełk",
+      "venue": "ryd",
+      "description": "Koncert w Hotelu Rydzewski. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go u organizatora.",
+      "url": "https://elkogloszenia.pl/wydarzenia/229482/oczarowanie"
+    },
+    {
+      "id": "siesta-w-drodze",
+      "title": "SIESTA w drodze: Ola Jas & Luiz Caracol",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-04-22",
+          "time": "18:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Koncert inspirowany muzyką portugalską, z zespołem.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem"
+    },
+    {
+      "id": "konkurs-jopka",
+      "title": "V Międzynarodowy Konkurs Wokalny im. Stanisława Jopka",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-04-27",
+          "time": "12:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Przesłuchania konkursowe.",
+      "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka"
+    },
+    {
+      "id": "eck-spektakl-pulapka",
+      "title": "Spektakl „Pułapka”",
+      "categories": [
+        "teatr"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "16:30"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "19:30"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://eck.elk.pl/spektakl-pulapka/"
+    },
+    {
+      "id": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
+      "title": "Kabaret Ani Mru-Mru – program pt. „Mniej więcej”",
+      "categories": [
+        "teatr"
+      ],
+      "dates": [
+        {
+          "date": "2027-03-07",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-03-07",
+          "time": "19:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/"
+    },
+    {
+      "id": "kino-hokus-krolestwo-magii",
+      "title": "Hokus: Królestwo magii",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "10:30"
+        },
+        {
+          "date": "2026-12-27",
+          "time": "12:45"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "12:00"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "14:30"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "11:00"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "13:30"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+    },
+    {
+      "id": "kino-powrot-klasyki-skrzypek-na-dachu",
+      "title": "Powrót Klasyki Skrzypek na dachu",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "15:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/powrot-klasyki-skrzypek-na-dachu/"
+    },
+    {
+      "id": "kino-diuna-czesc-trzecia",
+      "title": "Diuna: Część trzecia",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-27",
+          "time": "18:30"
+        },
+        {
+          "date": "2026-12-28",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+    },
+    {
+      "id": "kino-andre-rieu-pada-snieg",
+      "title": "André Rieu. Pada śnieg!",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "17:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/andre-rieu-pada-snieg/"
+    },
+    {
+      "id": "kino-oko-na-dokument-zobaczysz-wszystko",
+      "title": "Oko na Dokument Zobaczysz wszystko",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-29",
+          "time": "19:00"
+        }
+      ],
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/oko-na-dokument-zobaczysz-wszystko/"
+    }
+  ]
+}
