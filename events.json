@@ -100,6 +100,16 @@
       "name": "Konkatedra NMP Matki Kościoła",
       "lng": 22.30355,
       "lat": 54.30962
+    },
+    "giz-pilsudskiego": {
+      "name": "Plac Piłsudskiego",
+      "lng": 21.7697,
+      "lat": 54.0404
+    },
+    "gol-targowisko": {
+      "name": "Targowisko Miejskie",
+      "lng": 22.30228,
+      "lat": 54.30297
     }
   },
   "events": [
@@ -800,7 +810,8 @@
       "place": "Plac Piłsudskiego",
       "address": "Giżycko",
       "description": "Miejska zabawa sylwestrowa pod gołym niebem. Do tańca gra DJ Łojo, a o północy uczestnicy razem odliczają i witają Nowy Rok.",
-      "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/"
+      "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/",
+      "venue": "giz-pilsudskiego"
     },
     {
       "id": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
@@ -915,8 +926,8 @@
         }
       ],
       "town": "Olecko",
-      "place": "Targowisko miejskie \"Mój Rynek\"",
-      "address": "Olecko",
+      "place": "Targowisko Miejskie „Mój Rynek”",
+      "address": "ul. Rzeźnicka, Olecko",
       "description": "Plenerowe powitanie Nowego Roku, tym razem na targowisku „Mój Rynek”, a nie na placu Wolności. Grają DJ Cesare i Tassmański. Potem świętowanie przenosi się do Kina Mazur na bezpłatny koncert orkiestry dętej.",
       "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html"
     },
@@ -972,9 +983,10 @@
       ],
       "town": "Gołdap",
       "place": "Targowisko Miejskie",
-      "address": "Gołdap",
+      "address": "ul. Polna 2b, Gołdap",
       "description": "Wspólne świętowanie początku roku na targowisku miejskim, z pokazem fajerwerków. Mieszkańców i gości zapraszają starosta gołdapski i burmistrz Gołdapi.",
-      "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/"
+      "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/",
+      "venue": "gol-targowisko"
     },
     {
       "id": "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie",
