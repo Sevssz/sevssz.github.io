@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-24",
+  "checkedOn": "2026-12-25",
   "venues": {
     "eck": {
       "name": "Ełckie Centrum Kultury",
@@ -132,7 +132,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "Wystawa linorytów Marka Turkota w Ełckim Centrum Kultury.",
+      "description": "Grafiki Marka Turkota, artysty amatora, który tworzy linoryty od ponad dwudziestu lat. Pokazuje w nich przyrodę, codzienność i własne przeżycia.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4361/wystawa-linorytow-marka-turkota-niezwykle-spotkania",
       "free": true,
       "town": "Ełk"
@@ -260,7 +260,7 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "featured": true,
-      "description": "Koncert jazzowy z cyklu Jazz Meeting 2027.",
+      "description": "Koncert z cyklu Jazz Meeting 2027. Kubańsko-polski saksofonista Luis Nubiola i jego kwartet łączą jazz z latynoskimi rytmami i improwizacją.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027",
       "town": "Ełk"
     },
@@ -456,7 +456,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "Wokalny koncert jazzowy z cyklu Jazz Meeting 2027.",
+      "description": "Piosenki Krzysztofa Komedy w wykonaniu Wojciecha Myrczka, jazzowego wokalisty nagradzanego w Polsce i za granicą. Koncert z cyklu Jazz Meeting 2027.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
       "town": "Ełk"
     },
@@ -479,7 +479,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "Koncert w Ełckim Centrum Kultury. Tego dnia są dwa wejścia.",
+      "description": "Męski chór rozrywkowy śpiewa polskie i zagraniczne przeboje we własnych aranżacjach, od rocka po ballady. W repertuarze m.in. „The Show Must Go On” i „Skyfall”. Tego dnia są dwa koncerty.",
       "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk",
       "town": "Ełk"
     },
@@ -533,7 +533,7 @@
       "place": "Ulica Parkowa",
       "address": "Ełk",
       "venue": "park",
-      "description": "Bieg z kalendarza MOSiR.",
+      "description": "Bieg na dystansie 1963 metrów ulicami miasta i promenadą nad jeziorem. Start i meta są na ulicy Parkowej.",
       "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/",
       "town": "Ełk"
     },
@@ -591,7 +591,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "Koncert inspirowany muzyką portugalską, z zespołem.",
+      "description": "Muzyka inspirowana Lizboną, z portugalskimi i afrykańskimi brzmieniami. Śpiewają Ola Jas, polska piosenkopisarka, i Luiz Caracol, muzyk z Lizbony. Towarzyszy im zespół.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
       "town": "Ełk"
     },
@@ -610,7 +610,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "Przesłuchania konkursowe.",
+      "description": "Przesłuchania pierwszego etapu konkursu, który organizuje zespół „Mazowsze”. Uczestnicy śpiewają piosenki z jego repertuaru. Zgłosić mogą się amatorzy i zawodowcy w różnym wieku, przez stronę „Mazowsza”.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka",
       "town": "Ełk"
     },
@@ -634,7 +634,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Kryminał Edwarda Taylora w reżyserii Cezarego Żaka. Dwaj przyjaciele od lat piszą razem scenariusze telewizyjne. Kiedy jeden z nich chce pracować sam, zaczyna się niebezpieczna gra. Grają Marta Ścisłowicz, Piotr Głowacki, Leszek Lichota i Jędrzej Hycnar.",
       "url": "https://eck.elk.pl/spektakl-pulapka/"
     },
     {
@@ -657,7 +657,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Nowy program jednego z najbardziej znanych polskich kabaretów. Ani Mru-Mru bierze na warsztat absurdy codziennego życia, na które na co dzień nie zwracamy już uwagi.",
       "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/"
     },
     {
@@ -696,7 +696,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Animacja Disneya dla całej rodziny. Nastoletnia Billie odkrywa, że ma magiczne moce, i razem z mamą trafia do krainy czarownic, gdzie poznaje tajemnice swojej rodziny. Film z polskim dubbingiem.",
       "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
     },
     {
@@ -715,7 +715,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Słynny musical Normana Jewisona wraca do kin w 55. rocznicę premiery. Mleczarz Tewje z Anatewki próbuje pogodzić tradycję z wyborami swoich córek. W roli głównej Chaim Topol. Film zdobył trzy Oscary.",
       "url": "https://kino.elk.pl/film/powrot-klasyki-skrzypek-na-dachu/"
     },
     {
@@ -742,7 +742,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Ostatnia część trylogii Denisa Villeneuve'a. Od przejęcia władzy przez Paula Atrydę minęły prawie dwie dekady. Imperator mierzy się ze skutkami swoich rządów, spiskiem i powrotem Chani.",
       "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
     },
     {
@@ -761,7 +761,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Zimowy koncert André Rieu i Orkiestry Johanna Straussa z Maastricht, pokazywany na kinowym ekranie. W programie kolędy, walce i świąteczne przeboje, a także „Lulajże, Jezuniu” po polsku. Gościnnie śpiewa Emma Kok.",
       "url": "https://kino.elk.pl/film/andre-rieu-pada-snieg/"
     },
     {
@@ -780,7 +780,7 @@
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
-      "description": "",
+      "description": "Film Nathana Fieldera i Lance'a Oppenheima na granicy dokumentu i fikcji. Fielder zamieszkuje z Elizabeth Holmes, skazaną za oszustwo założycielką firmy Theranos, tuż przed jej pójściem do więzienia.",
       "url": "https://kino.elk.pl/film/oko-na-dokument-zobaczysz-wszystko/"
     },
     {
@@ -799,7 +799,7 @@
       "town": "Giżycko",
       "place": "Plac Piłsudskiego",
       "address": "Giżycko",
-      "description": "",
+      "description": "Miejska zabawa sylwestrowa pod gołym niebem. Do tańca gra DJ Łojo, a o północy uczestnicy razem odliczają i witają Nowy Rok.",
       "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/"
     },
     {
@@ -818,7 +818,7 @@
       "place": "Giżyckie Centrum Kultury",
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
-      "description": "",
+      "description": "Noworoczny koncert ze śpiewem, muzyką na żywo i tańcem. Występują Sylwia Ziółkowska (sopran), Bartosz Nowak (tenor), Maciej Przestrzelski (skrzypce), Monika Polaczek-Przestrzelska (fortepian) i Impressione Ballet. Prowadzi Laura Łącz.",
       "url": "https://gck.gizycko.pl/koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata/"
     },
     {
@@ -841,7 +841,7 @@
       "place": "Kino Nowa Fala",
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
-      "description": "",
+      "description": "Ostatnia część filmowej „Diuny”, wersja z napisami. Paul Atryda rządzi Imperium od prawie dwóch dekad i płaci za swoje dawne decyzje. Przeciw niemu zawiązuje się spisek, w którym ważną rolę gra Chani.",
       "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/"
     },
     {
@@ -860,7 +860,7 @@
       "place": "Kino Nowa Fala",
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
-      "description": "",
+      "description": "Ostatnia część filmowej „Diuny”, wersja z polskim dubbingiem. Paul Atryda rządzi Imperium od prawie dwóch dekad i płaci za swoje dawne decyzje. Przeciw niemu zawiązuje się spisek, w którym ważną rolę gra Chani.",
       "url": "https://kino.gizycko.pl/production/diuna-czesc-3-dubbing/"
     },
     {
@@ -879,7 +879,7 @@
       "place": "Kino Nowa Fala",
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
-      "description": "",
+      "description": "Geralt z Rivii, zawodowy łowca potworów, trafia na ucztę u królowej Calanthe w Cintrze. Staje tam po stronie tajemniczego rycerza Jeża, a stare Prawo Niespodzianki na zawsze łączy go z nienarodzoną jeszcze Ciri.",
       "url": "https://kino.gizycko.pl/production/wiedzmin/"
     },
     {
@@ -898,7 +898,7 @@
       "place": "Kino Nowa Fala",
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
-      "description": "",
+      "description": "Świąteczny koncert André Rieu z Maastricht na kinowym ekranie. Są kolędy, w tym polska „Lulajże, Jezuniu”, walce, duży chór męski, łyżwiarze i występ Emmy Kok.",
       "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/"
     },
     {
@@ -917,7 +917,7 @@
       "town": "Olecko",
       "place": "Targowisko miejskie \"Mój Rynek\"",
       "address": "Olecko",
-      "description": "",
+      "description": "Plenerowe powitanie Nowego Roku, tym razem na targowisku „Mój Rynek”, a nie na placu Wolności. Grają DJ Cesare i Tassmański. Potem świętowanie przenosi się do Kina Mazur na bezpłatny koncert orkiestry dętej.",
       "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html"
     },
     {
@@ -936,7 +936,7 @@
       "place": "Sala Kina Mazur",
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
-      "description": "",
+      "description": "Noworoczny koncert Miejskiej Orkiestry Dętej, którą prowadzi Weronika Kordowska. W programie muzyka Johanna Straussa w karnawałowym nastroju.",
       "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html"
     },
     {
@@ -955,7 +955,7 @@
       "place": "Sala Kina Mazur",
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
-      "description": "",
+      "description": "Kabaret przyjeżdża z programem „Kryzys złotego wieku” o blaskach i cieniach naszych czasów. Są nowe skecze, muzyka na akordeonie i zabawa z publicznością. Występują Marek Gajewski, Wojciech Smyk, Łukasz Adamus i Szczepan Szubzda.",
       "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html"
     },
     {
@@ -973,7 +973,7 @@
       "town": "Gołdap",
       "place": "Targowisko Miejskie",
       "address": "Gołdap",
-      "description": "",
+      "description": "Wspólne świętowanie początku roku na targowisku miejskim, z pokazem fajerwerków. Mieszkańców i gości zapraszają starosta gołdapski i burmistrz Gołdapi.",
       "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/"
     },
     {
@@ -993,7 +993,7 @@
       "place": "Konkatedra NMP Matki Kościoła",
       "address": "Gołdap",
       "venue": "gol-konkatedra",
-      "description": "",
+      "description": "Koncert kolęd w gołdapskiej konkatedrze, połączony ze wspólnym śpiewaniem. Występują uczestnicy pracowni wokalnej Domu Kultury, których przygotowuje Katarzyna Boruc.",
       "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/"
     },
     {
@@ -1012,7 +1012,7 @@
       "place": "Kino Kultura",
       "address": "ul. Krótka 2, Gołdap",
       "venue": "gol-dk",
-      "description": "",
+      "description": "Klub pokazuje film „Wiklinowy mąż”, baśniową i zabawną historię o samotności, miłości i byciu sobą. Po projekcji jest rozmowa o filmie.",
       "url": "https://dkgoldap.pl/aktualnosci/malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans/"
     },
     {
@@ -1031,7 +1031,7 @@
       "place": "Hala OSiR",
       "address": "ul. Partyzantów 31A, Gołdap",
       "venue": "gol-osir",
-      "description": "",
+      "description": "Czerwone Gitary przyjeżdżają z największymi przebojami z 60 lat istnienia zespołu. W programie m.in. „Takie ładne oczy” i „Niebo z moich stron”.",
       "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/"
     }
   ]
