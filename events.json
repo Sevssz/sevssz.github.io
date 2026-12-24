@@ -57,7 +57,8 @@
       "venue": "mhe",
       "free": true,
       "description": "Wystawa archeologiczna wypożyczona z Suwałk. Opowiada o Jaćwingach i o tym, co znaleziono w ich grobach. W święta godziny otwarcia mogą być inne.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4356/wystawa-w-mhe-jacwieskie-eldorado"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4356/wystawa-w-mhe-jacwieskie-eldorado",
+      "town": "Ełk"
     },
     {
       "id": "linoryty-turkot",
@@ -73,7 +74,8 @@
       "venue": "eck",
       "description": "Wystawa linorytów Marka Turkota w Ełckim Centrum Kultury.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4361/wystawa-linorytow-marka-turkota-niezwykle-spotkania",
-      "free": true
+      "free": true,
+      "town": "Ełk"
     },
     {
       "id": "gala-sylwestrowa-2026",
@@ -94,7 +96,8 @@
       "venue": "eck",
       "featured": true,
       "description": "Sylwestrowy koncert w trzech częściach z udziałem kilkorga wykonawców. Prowadzi Jakub Gąsowski.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4366/gala-sylwestrowa"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4366/gala-sylwestrowa",
+      "town": "Ełk"
     },
     {
       "id": "sylwester-miejski-2026",
@@ -115,7 +118,8 @@
       "free": true,
       "featured": true,
       "description": "Miejskie powitanie Nowego Roku z DJ-em na placu Jana Pawła II.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4368/sylwester-miejski-w-elku"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4368/sylwester-miejski-w-elku",
+      "town": "Ełk"
     },
     {
       "id": "elcka-zmarzlina-2027",
@@ -135,7 +139,8 @@
       "mapQuery": "Malinówka Wielka 1",
       "description": "Zimowy marsz na orientację. Do wyboru dwie trasy: 50 i 25 kilometrów.",
       "url": "https://mosir.elk.pl/imprezy/elcka-zmarzlina-2027-2/",
-      "venue": "malinowka"
+      "venue": "malinowka",
+      "town": "Malinówka Wielka"
     },
     {
       "id": "koledy-od-serca-do-ucha",
@@ -155,7 +160,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Kolędy w wykonaniu trzech chórów, młodzieżowych i seniorskich.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia",
+      "town": "Ełk"
     },
     {
       "id": "gospelk-2027",
@@ -174,7 +180,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Poświąteczny koncert chóru GospElk.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila",
+      "town": "Ełk"
     },
     {
       "id": "jazz-meeting-nubiola",
@@ -194,7 +201,8 @@
       "venue": "eck",
       "featured": true,
       "description": "Koncert jazzowy z cyklu Jazz Meeting 2027.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027",
+      "town": "Ełk"
     },
     {
       "id": "stara-nowa-pastoralka",
@@ -214,7 +222,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Spektakl Teatru Klasyki Polskiej nawiązujący do tradycji jasełek. W trakcie jest przerwa.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej",
+      "town": "Ełk"
     },
     {
       "id": "pucio-i-zima",
@@ -240,7 +249,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Film dla najmłodszych. Seans 9 stycznia odbywa się w ramach Poranka Filmowego dla Malucha.",
-      "url": "https://biletyna.pl/film/Pucio-i-zima-SDK/Elk"
+      "url": "https://biletyna.pl/film/Pucio-i-zima-SDK/Elk",
+      "town": "Ełk"
     },
     {
       "id": "odwilz",
@@ -266,7 +276,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Seans filmowy w sali widowiskowej Ełckiego Centrum Kultury.",
-      "url": "https://biletyna.pl/film/Odwilz/Elk"
+      "url": "https://biletyna.pl/film/Odwilz/Elk",
+      "town": "Ełk"
     },
     {
       "id": "wiklinowy-maz",
@@ -292,7 +303,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Seans filmowy w sali widowiskowej Ełckiego Centrum Kultury.",
-      "url": "https://biletyna.pl/film/Wiklinowy-maz/Elk"
+      "url": "https://biletyna.pl/film/Wiklinowy-maz/Elk",
+      "town": "Ełk"
     },
     {
       "id": "piasecka-bagus",
@@ -310,7 +322,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Program stand-upowy Katarzyny Piaseckiej.",
-      "url": "https://biletyna.pl/stand-up/Katarzyna-Piasecka/BAGUS/Elk"
+      "url": "https://biletyna.pl/stand-up/Katarzyna-Piasecka/BAGUS/Elk",
+      "town": "Ełk"
     },
     {
       "id": "kabaret-smile-contra",
@@ -328,7 +341,8 @@
       "address": "ul. Kolbego 11, Ełk",
       "venue": "hala",
       "description": "Program kabaretowy „CONTRA” w hali MOSiR.",
-      "url": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Elk"
+      "url": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Elk",
+      "town": "Ełk"
     },
     {
       "id": "policz-sie-z-cukrzyca",
@@ -345,7 +359,8 @@
       "address": "Ełk",
       "placeUnknown": true,
       "description": "Sportowe wydarzenie towarzyszące finałowi WOŚP, z kalendarza MOSiR.",
-      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+      "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "town": "Ełk"
     },
     {
       "id": "wieczor-burleski",
@@ -363,7 +378,8 @@
       "address": "ul. Nadjeziorna 2G, Ełk",
       "venue": "wie",
       "description": "Walentynkowy pokaz burleski w restauracji. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go w restauracji.",
-      "url": "https://elkogloszenia.pl/wydarzenia/230508/burleska-by-rose-de-noir-w-restauracji-miedzy-wierszami"
+      "url": "https://elkogloszenia.pl/wydarzenia/230508/burleska-by-rose-de-noir-w-restauracji-miedzy-wierszami",
+      "town": "Ełk"
     },
     {
       "id": "jazz-meeting-myrczek",
@@ -381,7 +397,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Wokalny koncert jazzowy z cyklu Jazz Meeting 2027.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
+      "town": "Ełk"
     },
     {
       "id": "meskie-brzmienia",
@@ -403,7 +420,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Koncert w Ełckim Centrum Kultury. Tego dnia są dwa wejścia.",
-      "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk"
+      "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk",
+      "town": "Ełk"
     },
     {
       "id": "kapiel-dla-odwaznych",
@@ -420,7 +438,8 @@
       "address": "Ełk",
       "placeUnknown": true,
       "description": "Zimowa kąpiel dla odważnych, z kalendarza MOSiR.",
-      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+      "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "town": "Ełk"
     },
     {
       "id": "plywanie-zimowe",
@@ -437,7 +456,8 @@
       "address": "Ełk",
       "placeUnknown": true,
       "description": "Zimowe pływanie, z kalendarza MOSiR.",
-      "url": "https://mosir.elk.pl/kalendarz-imprez/"
+      "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "town": "Ełk"
     },
     {
       "id": "tropem-wilczym",
@@ -454,7 +474,8 @@
       "address": "Ełk",
       "venue": "park",
       "description": "Bieg z kalendarza MOSiR.",
-      "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/"
+      "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/",
+      "town": "Ełk"
     },
     {
       "id": "mamma-mia-2",
@@ -473,7 +494,8 @@
       "address": "ul. Armii Krajowej 32, Ełk",
       "venue": "ryd",
       "description": "Muzyczny spektakl w Hotelu Rydzewski.",
-      "url": "https://biletyna.pl/spektakl/Mamma-Mia-2/Elk"
+      "url": "https://biletyna.pl/spektakl/Mamma-Mia-2/Elk",
+      "town": "Ełk"
     },
     {
       "id": "niewiadomski-oczarowanie",
@@ -491,7 +513,8 @@
       "address": "ul. Armii Krajowej 32, Ełk",
       "venue": "ryd",
       "description": "Koncert w Hotelu Rydzewski. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go u organizatora.",
-      "url": "https://elkogloszenia.pl/wydarzenia/229482/oczarowanie"
+      "url": "https://elkogloszenia.pl/wydarzenia/229482/oczarowanie",
+      "town": "Ełk"
     },
     {
       "id": "siesta-w-drodze",
@@ -509,7 +532,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Koncert inspirowany muzyką portugalską, z zespołem.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
+      "town": "Ełk"
     },
     {
       "id": "konkurs-jopka",
@@ -527,7 +551,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Przesłuchania konkursowe.",
-      "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka"
+      "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka",
+      "town": "Ełk"
     },
     {
       "id": "eck-spektakl-pulapka",
@@ -545,6 +570,7 @@
           "time": "19:30"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -567,6 +593,7 @@
           "time": "19:00"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -605,6 +632,7 @@
           "time": "13:30"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -623,6 +651,7 @@
           "time": "15:00"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -649,6 +678,7 @@
           "time": "16:00"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -667,6 +697,7 @@
           "time": "17:00"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
@@ -685,6 +716,7 @@
           "time": "19:00"
         }
       ],
+      "town": "Ełk",
       "place": "Ełckie Centrum Kultury",
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
