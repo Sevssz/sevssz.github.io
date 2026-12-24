@@ -40,6 +40,66 @@
       "name": "Malinówka Wielka",
       "lng": 22.30857,
       "lat": 53.90083
+    },
+    "gck": {
+      "name": "Giżyckie Centrum Kultury",
+      "lng": 21.75851,
+      "lat": 54.03758
+    },
+    "giz-grunwaldzki": {
+      "name": "Plac Grunwaldzki",
+      "lng": 21.7692,
+      "lat": 54.03599
+    },
+    "mcsl": {
+      "name": "Mazurskie Centrum Sportów Lodowych",
+      "lng": 21.78554,
+      "lat": 54.04353
+    },
+    "giz-hala": {
+      "name": "Hala MOSiR",
+      "lng": 21.76227,
+      "lat": 54.03732
+    },
+    "boyen": {
+      "name": "Twierdza Boyen",
+      "lng": 21.74919,
+      "lat": 54.03194
+    },
+    "ole-kino": {
+      "name": "Sala Kina Mazur",
+      "lng": 22.50735,
+      "lat": 54.03868
+    },
+    "lega": {
+      "name": "Hala Lega",
+      "lng": 22.50276,
+      "lat": 54.04517
+    },
+    "gol-osir": {
+      "name": "Hala OSiR",
+      "lng": 22.29659,
+      "lat": 54.3053
+    },
+    "teznie": {
+      "name": "Tężnie w Gołdapi",
+      "lng": 22.33312,
+      "lat": 54.32664
+    },
+    "giz-sp4": {
+      "name": "Hala Sportowa SP nr 4",
+      "lng": 21.76162,
+      "lat": 54.03739
+    },
+    "gol-dk": {
+      "name": "Dom Kultury w Gołdapi",
+      "lng": 22.30082,
+      "lat": 54.30879
+    },
+    "gol-konkatedra": {
+      "name": "Konkatedra NMP Matki Kościoła",
+      "lng": 22.30355,
+      "lat": 54.30962
     }
   },
   "events": [
@@ -722,6 +782,257 @@
       "venue": "eck",
       "description": "",
       "url": "https://kino.elk.pl/film/oko-na-dokument-zobaczysz-wszystko/"
+    },
+    {
+      "id": "gizycko-gck-miejski-sylwester-2026-27-w-gizycku",
+      "title": "Miejski Sylwester 2026/27 w Giżycku",
+      "categories": [
+        "imprezy"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-31",
+          "time": "22:30"
+        }
+      ],
+      "hours": "22:30–1:00",
+      "town": "Giżycko",
+      "place": "Plac Piłsudskiego",
+      "address": "Giżycko",
+      "description": "",
+      "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/"
+    },
+    {
+      "id": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
+      "title": "Koncert Noworoczny / Quatro Cartas – Muzyka z Czterech Stron Świata",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "17:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Giżyckie Centrum Kultury",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://gck.gizycko.pl/koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata/"
+    },
+    {
+      "id": "gizycko-kino-diuna-czesc-3-napisy",
+      "title": "Diuna Część 3 Napisy",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "20:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "19:30"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/"
+    },
+    {
+      "id": "gizycko-kino-diuna-czesc-3-dubbing",
+      "title": "Diuna Część 3 Dubbing",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "14:10"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-dubbing/"
+    },
+    {
+      "id": "gizycko-kino-wiedzmin",
+      "title": "Wiedźmin",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "17:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/wiedzmin/"
+    },
+    {
+      "id": "gizycko-kino-andre-rieu-pada-snieg",
+      "title": "Andre Rieu: Pada Śnieg",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-06",
+          "time": "17:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/"
+    },
+    {
+      "id": "olecko-rok-1103",
+      "title": "Olecko Świętuje Nowy Rok 2027!",
+      "categories": [
+        "koncerty",
+        "imprezy"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "16:00"
+        }
+      ],
+      "town": "Olecko",
+      "place": "Targowisko miejskie \"Mój Rynek\"",
+      "address": "Olecko",
+      "description": "",
+      "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html"
+    },
+    {
+      "id": "olecko-rok-1102",
+      "title": "Nowy Rok Warto Rozpocząć przy Dobrej Muzyce!",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "18:00"
+        }
+      ],
+      "town": "Olecko",
+      "place": "Sala Kina Mazur",
+      "address": "Plac Wolności 22, Olecko",
+      "venue": "ole-kino",
+      "description": "",
+      "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html"
+    },
+    {
+      "id": "olecko-rok-1095",
+      "title": "Kabaret Trzecia Strona Medalu",
+      "categories": [
+        "teatr"
+      ],
+      "dates": [
+        {
+          "date": "2027-04-10",
+          "time": "16:00"
+        }
+      ],
+      "town": "Olecko",
+      "place": "Sala Kina Mazur",
+      "address": "Plac Wolności 22, Olecko",
+      "venue": "ole-kino",
+      "description": "",
+      "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html"
+    },
+    {
+      "id": "goldap-dk-powitanie-nowego-roku-2027",
+      "title": "Powitanie Nowego Roku 2027!",
+      "categories": [
+        "inne"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-01",
+          "time": "19:00"
+        }
+      ],
+      "town": "Gołdap",
+      "place": "Targowisko Miejskie",
+      "address": "Gołdap",
+      "description": "",
+      "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/"
+    },
+    {
+      "id": "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie",
+      "title": "„Imię Jego”",
+      "categories": [
+        "koncerty",
+        "tradycyjne"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-03",
+          "time": "19:00"
+        }
+      ],
+      "town": "Gołdap",
+      "place": "Konkatedra NMP Matki Kościoła",
+      "address": "Gołdap",
+      "venue": "gol-konkatedra",
+      "description": "",
+      "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/"
+    },
+    {
+      "id": "goldap-dk-malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans",
+      "title": "Małomiasteczkowy Klub Filmowy",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-13",
+          "time": "18:00"
+        }
+      ],
+      "town": "Gołdap",
+      "place": "Kino Kultura",
+      "address": "ul. Krótka 2, Gołdap",
+      "venue": "gol-dk",
+      "description": "",
+      "url": "https://dkgoldap.pl/aktualnosci/malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans/"
+    },
+    {
+      "id": "goldap-osir-czerwone-gitary-the-best-of-11-03-2027-hala-osir",
+      "title": "Czerwone Gitary – The Best Of",
+      "categories": [
+        "koncerty"
+      ],
+      "dates": [
+        {
+          "date": "2027-03-11",
+          "time": "19:00"
+        }
+      ],
+      "town": "Gołdap",
+      "place": "Hala OSiR",
+      "address": "ul. Partyzantów 31A, Gołdap",
+      "venue": "gol-osir",
+      "description": "",
+      "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/"
     }
   ]
 }
