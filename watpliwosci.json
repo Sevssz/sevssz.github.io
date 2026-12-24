@@ -1,4 +1,193 @@
 {
   "checkedOn": "2026-12-24",
-  "doubts": []
+  "doubts": [
+    {
+      "keys": [
+        "gizycko-zimowa-liga-halowa-gizycko-2026"
+      ],
+      "date": "2026-11-29",
+      "endDate": "2027-03-02",
+      "time": "16:00",
+      "town": "Giżycko",
+      "place": "Hala Sportowa SP nr 4",
+      "categories": [
+        "sport"
+      ],
+      "key": "gizycko-zimowa-liga-halowa-gizycko-2026",
+      "title": "Zimowa Liga Halowa Giżycko 2026",
+      "when": "2026-11-29 16:00 – 2027-03-02, Hala Sportowa SP.4",
+      "url": "https://gizycko.pl/zimowa-liga-halowa-gizycko-2026-/",
+      "reasons": [
+        "trwa wiele tygodni, ale może nie odbywać się codziennie"
+      ]
+    },
+    {
+      "keys": [
+        "gizycko-promocja-sportow-lodowych-mcsl"
+      ],
+      "date": "2026-12-31",
+      "town": "Giżycko",
+      "place": "Mazurskie Centrum Sportów Lodowych",
+      "free": true,
+      "categories": [
+        "sport"
+      ],
+      "key": "gizycko-promocja-sportow-lodowych-mcsl",
+      "title": "Promocja Sportów Lodowych – MCSL",
+      "when": "2026-12-31, Mazurskie Centrum Sportów Lodowych",
+      "url": "https://gizycko.pl/promocja-sportow-lodowych-mcsl/",
+      "reasons": [
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-27"
+      ],
+      "date": "2026-12-27",
+      "endDate": "2026-12-30",
+      "town": "Olecko",
+      "place": "Hala Lega",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-27",
+      "title": "Wodny tor przeszkód na pływalni MOSiR Olecko",
+      "when": "2026-12-27 – 2026-12-30, Pływalnia MOSiR",
+      "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
+      "reasons": [
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-tenisowe-powitanie-nowego-roku-2027-01-01"
+      ],
+      "date": "2027-01-01",
+      "town": "Olecko",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-tenisowe-powitanie-nowego-roku-2027-01-01",
+      "title": "Tenisowe powitanie Nowego Roku",
+      "when": "2027-01-01",
+      "url": "https://mosir.olecko.pl/tenisowe-powitanie-nowego-roku-3/",
+      "reasons": [
+        "brak miejsca",
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02"
+      ],
+      "date": "2027-01-02",
+      "endDate": "2027-01-03",
+      "town": "Olecko",
+      "place": "Hala Lega",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02",
+      "title": "Wodny tor przeszkód na pływalni MOSiR Olecko",
+      "when": "2027-01-02 – 2027-01-03, Pływalnia MOSiR",
+      "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
+      "reasons": [
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09"
+      ],
+      "date": "2027-01-09",
+      "endDate": "2027-01-10",
+      "town": "Olecko",
+      "place": "Hala Lega",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09",
+      "title": "I Otwarty Turniej Tenisa Stołowego o Puchar Dyrektora MOSiR w Olecku",
+      "when": "2027-01-09 – 2027-01-10, Hala Lega w Olecku, ul. Park 1",
+      "url": "https://mosir.olecko.pl/i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku/",
+      "reasons": [
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31"
+      ],
+      "date": "2027-01-31",
+      "town": "Olecko",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31",
+      "title": "MOSIR Olecko gra z WOŚP",
+      "when": "2027-01-31",
+      "url": "https://fb.me/e/6ENLcAGbI",
+      "reasons": [
+        "brak miejsca",
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki-2027-03-13"
+      ],
+      "date": "2027-03-13",
+      "endDate": "2027-03-14",
+      "town": "Olecko",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki-2027-03-13",
+      "title": "Otyliada 2027. XII Ogólnopolski Nocny Maraton Pływacki",
+      "when": "2027-03-13 – 2027-03-14",
+      "url": "https://mosir.olecko.pl/otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki/",
+      "reasons": [
+        "brak miejsca",
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "goldap-osir-xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027"
+      ],
+      "date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "town": "Gołdap",
+      "categories": [
+        "sport"
+      ],
+      "key": "goldap-osir-xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027",
+      "title": "XXXI Bieg Jaćwingów",
+      "when": "2027-01-30 – 2027-01-31",
+      "url": "https://osirgoldap.pl/xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027-%f0%9f%8e%bf/",
+      "reasons": [
+        "brak miejsca",
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "pisz-pdk-powitanie-nowego-roku-2026-12-31"
+      ],
+      "date": "2026-12-31",
+      "town": "Pisz",
+      "categories": [
+        "inne"
+      ],
+      "key": "pisz-pdk-powitanie-nowego-roku-2026-12-31",
+      "title": "Powitanie Nowego Roku",
+      "when": "2026-12-31",
+      "url": "https://pdk.pisz.pl/aktualnosci/powitanie-nowego-roku-2",
+      "reasons": [
+        "brak miejsca",
+        "brak godziny"
+      ]
+    }
+  ]
 }
