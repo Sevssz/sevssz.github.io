@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-26",
+  "checkedOn": "2026-12-27",
   "venues": {
     "eck": {
       "name": "Ełckie Centrum Kultury",
@@ -700,6 +700,14 @@
         {
           "date": "2026-12-29",
           "time": "13:30"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "11:00"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "13:30"
         }
       ],
       "town": "Ełk",
@@ -745,6 +753,10 @@
         },
         {
           "date": "2026-12-29",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-02",
           "time": "16:00"
         }
       ],
@@ -792,6 +804,25 @@
       "venue": "eck",
       "description": "Film Nathana Fieldera i Lance'a Oppenheima na granicy dokumentu i fikcji. Fielder zamieszkuje z Elizabeth Holmes, skazaną za oszustwo założycielką firmy Theranos, tuż przed jej pójściem do więzienia.",
       "url": "https://kino.elk.pl/film/oko-na-dokument-zobaczysz-wszystko/"
+    },
+    {
+      "id": "kino-dziki-kon-dziewiec",
+      "title": "Dziki koń dziewięć",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-02",
+          "time": "19:00"
+        }
+      ],
+      "town": "Ełk",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
     },
     {
       "id": "gizycko-gck-miejski-sylwester-2026-27-w-gizycku",
