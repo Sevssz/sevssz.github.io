@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-27",
+  "checkedOn": "2026-12-28",
   "venues": {
     "eck": {
       "name": "Ełckie Centrum Kultury",
@@ -678,14 +678,6 @@
       ],
       "dates": [
         {
-          "date": "2026-12-27",
-          "time": "10:30"
-        },
-        {
-          "date": "2026-12-27",
-          "time": "12:45"
-        },
-        {
           "date": "2026-12-28",
           "time": "12:00"
         },
@@ -708,6 +700,14 @@
         {
           "date": "2027-01-02",
           "time": "13:30"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "11:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "13:30"
         }
       ],
       "town": "Ełk",
@@ -716,56 +716,6 @@
       "venue": "eck",
       "description": "Animacja Disneya dla całej rodziny. Nastoletnia Billie odkrywa, że ma magiczne moce, i razem z mamą trafia do krainy czarownic, gdzie poznaje tajemnice swojej rodziny. Film z polskim dubbingiem.",
       "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
-    },
-    {
-      "id": "kino-powrot-klasyki-skrzypek-na-dachu",
-      "title": "Powrót Klasyki Skrzypek na dachu",
-      "categories": [
-        "kino"
-      ],
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "time": "15:00"
-        }
-      ],
-      "town": "Ełk",
-      "place": "Ełckie Centrum Kultury",
-      "address": "ul. Wojska Polskiego 47, Ełk",
-      "venue": "eck",
-      "description": "Słynny musical Normana Jewisona wraca do kin w 55. rocznicę premiery. Mleczarz Tewje z Anatewki próbuje pogodzić tradycję z wyborami swoich córek. W roli głównej Chaim Topol. Film zdobył trzy Oscary.",
-      "url": "https://kino.elk.pl/film/powrot-klasyki-skrzypek-na-dachu/"
-    },
-    {
-      "id": "kino-diuna-czesc-trzecia",
-      "title": "Diuna: Część trzecia",
-      "categories": [
-        "kino"
-      ],
-      "dates": [
-        {
-          "date": "2026-12-27",
-          "time": "18:30"
-        },
-        {
-          "date": "2026-12-28",
-          "time": "20:00"
-        },
-        {
-          "date": "2026-12-29",
-          "time": "16:00"
-        },
-        {
-          "date": "2027-01-02",
-          "time": "16:00"
-        }
-      ],
-      "town": "Ełk",
-      "place": "Ełckie Centrum Kultury",
-      "address": "ul. Wojska Polskiego 47, Ełk",
-      "venue": "eck",
-      "description": "Ostatnia część trylogii Denisa Villeneuve'a. Od przejęcia władzy przez Paula Atrydę minęły prawie dwie dekady. Imperator mierzy się ze skutkami swoich rządów, spiskiem i powrotem Chani.",
-      "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
     },
     {
       "id": "kino-andre-rieu-pada-snieg",
@@ -785,6 +735,37 @@
       "venue": "eck",
       "description": "Zimowy koncert André Rieu i Orkiestry Johanna Straussa z Maastricht, pokazywany na kinowym ekranie. W programie kolędy, walce i świąteczne przeboje, a także „Lulajże, Jezuniu” po polsku. Gościnnie śpiewa Emma Kok.",
       "url": "https://kino.elk.pl/film/andre-rieu-pada-snieg/"
+    },
+    {
+      "id": "kino-diuna-czesc-trzecia",
+      "title": "Diuna: Część trzecia",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2026-12-28",
+          "time": "20:00"
+        },
+        {
+          "date": "2026-12-29",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-02",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-03",
+          "time": "16:00"
+        }
+      ],
+      "town": "Ełk",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Ostatnia część trylogii Denisa Villeneuve'a. Od przejęcia władzy przez Paula Atrydę minęły prawie dwie dekady. Imperator mierzy się ze skutkami swoich rządów, spiskiem i powrotem Chani.",
+      "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
     },
     {
       "id": "kino-oko-na-dokument-zobaczysz-wszystko",
@@ -814,6 +795,10 @@
       "dates": [
         {
           "date": "2027-01-02",
+          "time": "19:00"
+        },
+        {
+          "date": "2027-01-03",
           "time": "19:00"
         }
       ],
