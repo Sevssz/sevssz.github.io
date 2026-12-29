@@ -660,6 +660,27 @@
       "price": "potrzebny bilet"
     },
     {
+      "id": "eck-karnawalowa-potancowka",
+      "title": "Karnawałowa Potańcówka",
+      "categories": [
+        "inne"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-27",
+          "time": "17:00"
+        }
+      ],
+      "hours": "17:00–21:00",
+      "town": "Ełk",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "",
+      "url": "https://eck.elk.pl/karnawalowa-potancowka/",
+      "price": "potrzebny bilet"
+    },
+    {
       "id": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
       "title": "Kabaret Ani Mru-Mru – program pt. „Mniej więcej”",
       "categories": [
@@ -982,6 +1003,18 @@
         {
           "date": "2027-01-17",
           "time": "14:00"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "13:50"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "13:50"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "13:50"
         }
       ],
       "town": "Giżycko",
@@ -1087,6 +1120,18 @@
         {
           "date": "2027-01-17",
           "time": "18:15"
+        },
+        {
+          "date": "2027-01-22",
+          "time": "15:50"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "15:50"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "15:50"
         }
       ],
       "town": "Giżycko",
@@ -1095,6 +1140,149 @@
       "venue": "gck",
       "description": "",
       "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/"
+    },
+    {
+      "id": "gizycko-kino-adam",
+      "title": "ADAM",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "18:00"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "18:00"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "18:00"
+        },
+        {
+          "date": "2027-01-29",
+          "time": "17:50"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "17:50"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "17:50"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/adam/"
+    },
+    {
+      "id": "gizycko-kino-dziki-kon-dziewiec",
+      "title": "Dziki Koń Dziewięć",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-22",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-23",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-24",
+          "time": "20:15"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/"
+    },
+    {
+      "id": "gizycko-kino-avengers-doomsday-dubbing",
+      "title": "Avengers Doomsday Dubbing",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "time": "15:00"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "15:00"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "15:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/"
+    },
+    {
+      "id": "gizycko-kino-avengers-doomsday-napisy",
+      "title": "Avengers Doomsday Napisy",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-29",
+          "time": "20:10"
+        },
+        {
+          "date": "2027-01-30",
+          "time": "20:10"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "20:10"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/"
+    },
+    {
+      "id": "gizycko-kino-pucio-i-zima",
+      "title": "Pucio i Zima",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-30",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-31",
+          "time": "14:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/pucio-i-zima/"
     },
     {
       "id": "olecko-rok-1103",
