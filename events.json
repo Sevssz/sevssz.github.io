@@ -167,7 +167,8 @@
       "featured": true,
       "description": "Sylwestrowy koncert w trzech częściach z udziałem kilkorga wykonawców. Prowadzi Jakub Gąsowski.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4366/gala-sylwestrowa",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "sylwester-miejski-2026",
@@ -231,7 +232,8 @@
       "venue": "eck",
       "description": "Kolędy w wykonaniu trzech chórów, młodzieżowych i seniorskich.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "20 zł"
     },
     {
       "id": "gospelk-2027",
@@ -251,7 +253,8 @@
       "venue": "eck",
       "description": "Poświąteczny koncert chóru GospElk.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "30 zł"
     },
     {
       "id": "jazz-meeting-nubiola",
@@ -272,7 +275,8 @@
       "featured": true,
       "description": "Koncert z cyklu Jazz Meeting 2027. Kubańsko-polski saksofonista Luis Nubiola i jego kwartet łączą jazz z latynoskimi rytmami i improwizacją.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "stara-nowa-pastoralka",
@@ -293,7 +297,8 @@
       "venue": "eck",
       "description": "Spektakl Teatru Klasyki Polskiej nawiązujący do tradycji jasełek. W trakcie jest przerwa.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "pucio-i-zima",
@@ -393,7 +398,8 @@
       "venue": "eck",
       "description": "Program stand-upowy Katarzyny Piaseckiej.",
       "url": "https://biletyna.pl/stand-up/Katarzyna-Piasecka/BAGUS/Elk",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "kabaret-smile-contra",
@@ -412,7 +418,8 @@
       "venue": "hala",
       "description": "Program kabaretowy „CONTRA” w hali MOSiR.",
       "url": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Elk",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "policz-sie-z-cukrzyca",
@@ -468,7 +475,8 @@
       "venue": "eck",
       "description": "Piosenki Krzysztofa Komedy w wykonaniu Wojciecha Myrczka, jazzowego wokalisty nagradzanego w Polsce i za granicą. Koncert z cyklu Jazz Meeting 2027.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "meskie-brzmienia",
@@ -491,7 +499,8 @@
       "venue": "eck",
       "description": "Męski chór rozrywkowy śpiewa polskie i zagraniczne przeboje we własnych aranżacjach, od rocka po ballady. W repertuarze m.in. „The Show Must Go On” i „Skyfall”. Tego dnia są dwa koncerty.",
       "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "kapiel-dla-odwaznych",
@@ -565,7 +574,8 @@
       "venue": "ryd",
       "description": "Muzyczny spektakl w Hotelu Rydzewski.",
       "url": "https://biletyna.pl/spektakl/Mamma-Mia-2/Elk",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "niewiadomski-oczarowanie",
@@ -603,7 +613,8 @@
       "venue": "eck",
       "description": "Muzyka inspirowana Lizboną, z portugalskimi i afrykańskimi brzmieniami. Śpiewają Ola Jas, polska piosenkopisarka, i Luiz Caracol, muzyk z Lizbony. Towarzyszy im zespół.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "potrzebny bilet"
     },
     {
       "id": "konkurs-jopka",
@@ -645,7 +656,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Kryminał Edwarda Taylora w reżyserii Cezarego Żaka. Dwaj przyjaciele od lat piszą razem scenariusze telewizyjne. Kiedy jeden z nich chce pracować sam, zaczyna się niebezpieczna gra. Grają Marta Ścisłowicz, Piotr Głowacki, Leszek Lichota i Jędrzej Hycnar.",
-      "url": "https://eck.elk.pl/spektakl-pulapka/"
+      "url": "https://eck.elk.pl/spektakl-pulapka/",
+      "price": "potrzebny bilet"
     },
     {
       "id": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
@@ -668,7 +680,8 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Nowy program jednego z najbardziej znanych polskich kabaretów. Ani Mru-Mru bierze na warsztat absurdy codziennego życia, na które na co dzień nie zwracamy już uwagi.",
-      "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/"
+      "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/",
+      "price": "potrzebny bilet"
     },
     {
       "id": "kino-hokus-krolestwo-magii",
@@ -804,7 +817,8 @@
       "address": "Giżycko",
       "venue": "giz-pilsudskiego",
       "description": "Miejska zabawa sylwestrowa pod gołym niebem. Do tańca gra DJ Łojo, a o północy uczestnicy razem odliczają i witają Nowy Rok.",
-      "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/"
+      "url": "https://gck.gizycko.pl/miejski-sylwester-2026-27-w-gizycku/",
+      "free": true
     },
     {
       "id": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
@@ -927,6 +941,162 @@
       "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/"
     },
     {
+      "id": "gizycko-kino-angry-birds-3",
+      "title": "Angry Birds 3",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-08",
+          "time": "18:15"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "18:15"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "18:15"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "14:00"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "14:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/angry-birds-3/"
+    },
+    {
+      "id": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+      "title": "Jumanji: Wielka Ucieczka Dubbing",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "16:00"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "16:00"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/"
+    },
+    {
+      "id": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+      "title": "Jumanji: Wielka Ucieczka Napisy",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-08",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-09",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-10",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-15",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "20:15"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "20:15"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/"
+    },
+    {
+      "id": "gizycko-kino-narzeczony-na-niby-2",
+      "title": "Narzeczony na Niby 2",
+      "categories": [
+        "kino"
+      ],
+      "dates": [
+        {
+          "date": "2027-01-15",
+          "time": "18:15"
+        },
+        {
+          "date": "2027-01-16",
+          "time": "18:15"
+        },
+        {
+          "date": "2027-01-17",
+          "time": "18:15"
+        }
+      ],
+      "town": "Giżycko",
+      "place": "Kino Nowa Fala",
+      "address": "ul. Konarskiego 8, Giżycko",
+      "venue": "gck",
+      "description": "",
+      "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/"
+    },
+    {
       "id": "olecko-rok-1103",
       "title": "Olecko Świętuje Nowy Rok 2027!",
       "categories": [
@@ -943,7 +1113,8 @@
       "place": "Targowisko Miejskie „Mój Rynek”",
       "address": "ul. Rzeźnicka, Olecko",
       "description": "Plenerowe powitanie Nowego Roku, tym razem na targowisku „Mój Rynek”, a nie na placu Wolności. Grają DJ Cesare i Tassmański. Potem świętowanie przenosi się do Kina Mazur na bezpłatny koncert orkiestry dętej.",
-      "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html",
+      "free": true
     },
     {
       "id": "olecko-rok-1102",
@@ -961,6 +1132,7 @@
       "place": "Sala Kina Mazur",
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
+      "free": true,
       "description": "Noworoczny koncert Miejskiej Orkiestry Dętej, którą prowadzi Weronika Kordowska. W programie muzyka Johanna Straussa w karnawałowym nastroju.",
       "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html"
     },
@@ -981,7 +1153,8 @@
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
       "description": "Kabaret przyjeżdża z programem „Kryzys złotego wieku” o blaskach i cieniach naszych czasów. Są nowe skecze, muzyka na akordeonie i zabawa z publicznością. Występują Marek Gajewski, Wojciech Smyk, Łukasz Adamus i Szczepan Szubzda.",
-      "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html",
+      "price": "potrzebny bilet"
     },
     {
       "id": "goldap-dk-powitanie-nowego-roku-2027",
@@ -1000,7 +1173,8 @@
       "address": "ul. Polna 2b, Gołdap",
       "venue": "gol-targowisko",
       "description": "Wspólne świętowanie początku roku na targowisku miejskim, z pokazem fajerwerków. Mieszkańców i gości zapraszają starosta gołdapski i burmistrz Gołdapi.",
-      "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/"
+      "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/",
+      "free": true
     },
     {
       "id": "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie",
@@ -1020,7 +1194,8 @@
       "address": "Gołdap",
       "venue": "gol-konkatedra",
       "description": "Koncert kolęd w gołdapskiej konkatedrze, połączony ze wspólnym śpiewaniem. Występują uczestnicy pracowni wokalnej Domu Kultury, których przygotowuje Katarzyna Boruc.",
-      "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/"
+      "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/",
+      "free": true
     },
     {
       "id": "goldap-dk-malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans",
@@ -1058,7 +1233,8 @@
       "address": "ul. Partyzantów 31A, Gołdap",
       "venue": "gol-osir",
       "description": "Czerwone Gitary przyjeżdżają z największymi przebojami z 60 lat istnienia zespołu. W programie m.in. „Takie ładne oczy” i „Niebo z moich stron”.",
-      "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/"
+      "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/",
+      "price": "potrzebny bilet"
     }
   ]
 }
