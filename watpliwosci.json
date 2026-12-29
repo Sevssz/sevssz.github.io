@@ -1,5 +1,5 @@
 {
-  "checkedOn": "2026-12-28",
+  "checkedOn": "2026-12-29",
   "doubts": [
     {
       "keys": [
@@ -42,18 +42,54 @@
     },
     {
       "keys": [
-        "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-28"
+        "gizycko-noworoczne-zwiedzanie-gizycka"
       ],
-      "date": "2026-12-28",
+      "date": "2027-01-01",
+      "time": "15:00",
+      "town": "Giżycko",
+      "categories": [
+        "inne"
+      ],
+      "key": "gizycko-noworoczne-zwiedzanie-gizycka",
+      "title": "Noworoczne zwiedzanie Giżycka",
+      "when": "2027-01-01 15:00",
+      "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
+      "reasons": [
+        "brak miejsca"
+      ]
+    },
+    {
+      "keys": [
+        "gizycko-xiv-orszak-trzech-kroli"
+      ],
+      "date": "2027-01-06",
+      "time": "12:30",
+      "town": "Giżycko",
+      "categories": [
+        "inne"
+      ],
+      "key": "gizycko-xiv-orszak-trzech-kroli",
+      "title": "XIV Orszak Trzech Króli",
+      "when": "2027-01-06 12:30",
+      "url": "https://gizycko.pl/xiv-orszak-trzech-kroli/",
+      "reasons": [
+        "brak miejsca"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-29"
+      ],
+      "date": "2026-12-29",
       "endDate": "2026-12-30",
       "town": "Olecko",
       "place": "Hala Lega",
       "categories": [
         "sport"
       ],
-      "key": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-28",
+      "key": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2026-12-29",
       "title": "Wodny tor przeszkód na pływalni MOSiR Olecko",
-      "when": "2026-12-28 – 2026-12-30, Pływalnia MOSiR",
+      "when": "2026-12-29 – 2026-12-30, Pływalnia MOSiR",
       "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
       "reasons": [
         "brak godziny"
@@ -93,6 +129,24 @@
       "when": "2027-01-02 – 2027-01-03, Pływalnia MOSiR",
       "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
       "reasons": [
+        "brak godziny"
+      ]
+    },
+    {
+      "keys": [
+        "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03"
+      ],
+      "date": "2027-01-03",
+      "town": "Olecko",
+      "categories": [
+        "sport"
+      ],
+      "key": "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03",
+      "title": "Rolkowisko w Hali Lega",
+      "when": "2027-01-03",
+      "url": "https://mosir.olecko.pl/rolkowisko-w-hali-lega-5/",
+      "reasons": [
+        "brak miejsca",
         "brak godziny"
       ]
     },
