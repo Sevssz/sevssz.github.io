@@ -128,6 +128,9 @@
       "free": true,
       "description": "Wystawa archeologiczna wypożyczona z Suwałk. Opowiada o Jaćwingach i o tym, co znaleziono w ich grobach. W święta godziny otwarcia mogą być inne.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4356/wystawa-w-mhe-jacwieskie-eldorado",
+      "sources": [
+        "miasto"
+      ],
       "town": "Ełk"
     },
     {
@@ -145,6 +148,10 @@
       "description": "Grafiki Marka Turkota, artysty amatora, który tworzy linoryty od ponad dwudziestu lat. Pokazuje w nich przyrodę, codzienność i własne przeżycia.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4361/wystawa-linorytow-marka-turkota-niezwykle-spotkania",
       "free": true,
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk"
     },
     {
@@ -166,6 +173,10 @@
       "description": "Zimowy marsz na orientację. Do wyboru dwie trasy: 50 i 25 kilometrów.",
       "url": "https://mosir.elk.pl/imprezy/elcka-zmarzlina-2027-2/",
       "venue": "malinowka",
+      "sources": [
+        "miasto",
+        "mosir"
+      ],
       "town": "Malinówka Wielka"
     },
     {
@@ -187,6 +198,10 @@
       "venue": "eck",
       "description": "Kolędy w wykonaniu trzech chórów, młodzieżowych i seniorskich.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "20 zł"
     },
@@ -208,6 +223,10 @@
       "venue": "eck",
       "description": "Poświąteczny koncert chóru GospElk.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "30 zł"
     },
@@ -230,6 +249,10 @@
       "featured": true,
       "description": "Koncert z cyklu Jazz Meeting 2027. Kubańsko-polski saksofonista Luis Nubiola i jego kwartet łączą jazz z latynoskimi rytmami i improwizacją.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -252,6 +275,10 @@
       "venue": "eck",
       "description": "Spektakl Teatru Klasyki Polskiej nawiązujący do tradycji jasełek. W trakcie jest przerwa.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -373,6 +400,9 @@
       "venue": "hala",
       "description": "Program kabaretowy „CONTRA” w hali MOSiR.",
       "url": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Elk",
+      "sources": [
+        "mosir"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -392,6 +422,9 @@
       "placeUnknown": true,
       "description": "Sportowe wydarzenie towarzyszące finałowi WOŚP, z kalendarza MOSiR.",
       "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "sources": [
+        "mosir"
+      ],
       "town": "Ełk"
     },
     {
@@ -430,6 +463,10 @@
       "venue": "eck",
       "description": "Piosenki Krzysztofa Komedy w wykonaniu Wojciecha Myrczka, jazzowego wokalisty nagradzanego w Polsce i za granicą. Koncert z cyklu Jazz Meeting 2027.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -454,6 +491,9 @@
       "venue": "eck",
       "description": "Męski chór rozrywkowy śpiewa polskie i zagraniczne przeboje we własnych aranżacjach, od rocka po ballady. W repertuarze m.in. „The Show Must Go On” i „Skyfall”. Tego dnia są dwa koncerty.",
       "url": "https://biletyna.pl/koncert/MESKIE-BRZMIENIA/Elk",
+      "sources": [
+        "eck"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -473,6 +513,9 @@
       "placeUnknown": true,
       "description": "Zimowa kąpiel dla odważnych, z kalendarza MOSiR.",
       "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "sources": [
+        "mosir"
+      ],
       "town": "Ełk"
     },
     {
@@ -491,6 +534,9 @@
       "placeUnknown": true,
       "description": "Zimowe pływanie, z kalendarza MOSiR.",
       "url": "https://mosir.elk.pl/kalendarz-imprez/",
+      "sources": [
+        "mosir"
+      ],
       "town": "Ełk"
     },
     {
@@ -509,6 +555,9 @@
       "venue": "park",
       "description": "Bieg na dystansie 1963 metrów ulicami miasta i promenadą nad jeziorem. Start i meta są na ulicy Parkowej.",
       "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/",
+      "sources": [
+        "mosir"
+      ],
       "town": "Ełk"
     },
     {
@@ -568,6 +617,10 @@
       "venue": "eck",
       "description": "Muzyka inspirowana Lizboną, z portugalskimi i afrykańskimi brzmieniami. Śpiewają Ola Jas, polska piosenkopisarka, i Luiz Caracol, muzyk z Lizbony. Towarzyszy im zespół.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk",
       "price": "potrzebny bilet"
     },
@@ -588,6 +641,10 @@
       "venue": "eck",
       "description": "Przesłuchania pierwszego etapu konkursu, który organizuje zespół „Mazowsze”. Uczestnicy śpiewają piosenki z jego repertuaru. Zgłosić mogą się amatorzy i zawodowcy w różnym wieku, przez stronę „Mazowsza”.",
       "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka",
+      "sources": [
+        "eck",
+        "miasto"
+      ],
       "town": "Ełk"
     },
     {
@@ -612,6 +669,9 @@
       "venue": "eck",
       "description": "Kryminał Edwarda Taylora w reżyserii Cezarego Żaka. Dwaj przyjaciele od lat piszą razem scenariusze telewizyjne. Kiedy jeden z nich chce pracować sam, zaczyna się niebezpieczna gra. Grają Marta Ścisłowicz, Piotr Głowacki, Leszek Lichota i Jędrzej Hycnar.",
       "url": "https://eck.elk.pl/spektakl-pulapka/",
+      "sources": [
+        "eck"
+      ],
       "price": "potrzebny bilet"
     },
     {
@@ -633,6 +693,9 @@
       "venue": "eck",
       "description": "Wieczór taneczny w karnawale, z muzyką i zabawą na parkiecie. Organizator radzi założyć buty, w których wygodnie się tańczy.",
       "url": "https://eck.elk.pl/karnawalowa-potancowka/",
+      "sources": [
+        "eck"
+      ],
       "price": "potrzebny bilet"
     },
     {
@@ -657,6 +720,9 @@
       "venue": "eck",
       "description": "Nowy program jednego z najbardziej znanych polskich kabaretów. Ani Mru-Mru bierze na warsztat absurdy codziennego życia, na które na co dzień nie zwracamy już uwagi.",
       "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/",
+      "sources": [
+        "eck"
+      ],
       "price": "potrzebny bilet"
     },
     {
@@ -688,7 +754,10 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Animacja Disneya dla całej rodziny. Nastoletnia Billie odkrywa, że ma magiczne moce, i razem z mamą trafia do krainy czarownic, gdzie poznaje tajemnice swojej rodziny. Film z polskim dubbingiem.",
-      "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+      "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/",
+      "sources": [
+        "kino"
+      ]
     },
     {
       "id": "kino-diuna-czesc-trzecia",
@@ -708,6 +777,14 @@
         {
           "date": "2027-01-04",
           "time": "19:30"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "19:30"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "19:30"
         }
       ],
       "town": "Ełk",
@@ -715,7 +792,10 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Ostatnia część trylogii Denisa Villeneuve'a. Od przejęcia władzy przez Paula Atrydę minęły prawie dwie dekady. Imperator mierzy się ze skutkami swoich rządów, spiskiem i powrotem Chani.",
-      "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+      "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/",
+      "sources": [
+        "kino"
+      ]
     },
     {
       "id": "kino-dziki-kon-dziewiec",
@@ -735,6 +815,14 @@
         {
           "date": "2027-01-04",
           "time": "17:00"
+        },
+        {
+          "date": "2027-01-05",
+          "time": "17:00"
+        },
+        {
+          "date": "2027-01-07",
+          "time": "17:00"
         }
       ],
       "town": "Ełk",
@@ -742,7 +830,10 @@
       "address": "ul. Wojska Polskiego 47, Ełk",
       "venue": "eck",
       "description": "Czarna komedia Martina McDonagha. W 1973 roku dwaj agenci CIA jadą z Chile na Wyspę Wielkanocną, gdzie wracają do nich dawne sprawy, a zadanie komplikuje znajomość z dwiema studentkami. Grają John Malkovich, Sam Rockwell i Steve Buscemi.",
-      "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+      "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/",
+      "sources": [
+        "kino"
+      ]
     },
     {
       "id": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
@@ -761,7 +852,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Noworoczny koncert ze śpiewem, muzyką na żywo i tańcem. Występują Sylwia Ziółkowska (sopran), Bartosz Nowak (tenor), Maciej Przestrzelski (skrzypce), Monika Polaczek-Przestrzelska (fortepian) i Impressione Ballet. Prowadzi Laura Łącz.",
-      "url": "https://gck.gizycko.pl/koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata/"
+      "url": "https://gck.gizycko.pl/koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata/",
+      "sources": [
+        "gizycko-gck"
+      ]
     },
     {
       "id": "gizycko-gck-wielkie-koledowanie-w-gck-zapraszamy-14-stycznia",
@@ -782,7 +876,10 @@
       "venue": "gck",
       "free": true,
       "description": "Koncert, na którym dwudziestu wokalistów zaśpiewa kolędy polskie i zagraniczne. Udział nic nie kosztuje, ale trzeba wcześniej odebrać wejściówkę w kasie centrum kultury, bo liczba miejsc jest ograniczona.",
-      "url": "https://gck.gizycko.pl/wielkie-koledowanie-w-gck-zapraszamy-14-stycznia/"
+      "url": "https://gck.gizycko.pl/wielkie-koledowanie-w-gck-zapraszamy-14-stycznia/",
+      "sources": [
+        "gizycko-gck"
+      ]
     },
     {
       "id": "gizycko-kino-diuna-czesc-3-napisy",
@@ -805,7 +902,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Ostatnia część filmowej „Diuny”, wersja z napisami. Paul Atryda rządzi Imperium od prawie dwóch dekad i płaci za swoje dawne decyzje. Przeciw niemu zawiązuje się spisek, w którym ważną rolę gra Chani.",
-      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/"
+      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-diuna-czesc-3-dubbing",
@@ -824,7 +924,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Ostatnia część filmowej „Diuny”, wersja z polskim dubbingiem. Paul Atryda rządzi Imperium od prawie dwóch dekad i płaci za swoje dawne decyzje. Przeciw niemu zawiązuje się spisek, w którym ważną rolę gra Chani.",
-      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-dubbing/"
+      "url": "https://kino.gizycko.pl/production/diuna-czesc-3-dubbing/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-wiedzmin",
@@ -843,7 +946,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Geralt z Rivii, zawodowy łowca potworów, trafia na ucztę u królowej Calanthe w Cintrze. Staje tam po stronie tajemniczego rycerza Jeża, a stare Prawo Niespodzianki na zawsze łączy go z nienarodzoną jeszcze Ciri.",
-      "url": "https://kino.gizycko.pl/production/wiedzmin/"
+      "url": "https://kino.gizycko.pl/production/wiedzmin/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-andre-rieu-pada-snieg",
@@ -862,7 +968,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Świąteczny koncert André Rieu z Maastricht na kinowym ekranie. Są kolędy, w tym polska „Lulajże, Jezuniu”, walce, duży chór męski, łyżwiarze i występ Emmy Kok.",
-      "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/"
+      "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-angry-birds-3",
@@ -925,7 +1034,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Animacja dla całej rodziny. Czerwony ptak Red zostaje ojcem i ma pod opieką gromadkę piskląt. Przyjaciele próbują mu pomóc, choć o dzieciach nic nie wiedzą, a przy okazji trzeba jeszcze ocalić świat.",
-      "url": "https://kino.gizycko.pl/production/angry-birds-3/"
+      "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
@@ -964,7 +1076,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Kolejna część przygodowej serii z Dwayne'em Johnsonem, Kevinem Hartem, Jackiem Blackiem i Karen Gillan. Gracze uciekli już z Jumanji, ale teraz gra wydostaje się do prawdziwego świata i wywraca codzienność do góry nogami. Wersja z dubbingiem.",
-      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/"
+      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
@@ -1003,7 +1118,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Kolejna część przygodowej serii z Dwayne'em Johnsonem, Kevinem Hartem, Jackiem Blackiem i Karen Gillan. Gracze uciekli już z Jumanji, ale teraz gra wydostaje się do prawdziwego świata i wywraca codzienność do góry nogami. Wersja z napisami.",
-      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/"
+      "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-narzeczony-na-niby-2",
@@ -1042,7 +1160,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Polska komedia romantyczna. Karina i Szymon po ośmiu latach razem są o krok od rozwodu, a jego siostra Olka udaje przed rodziną, że na wsi wiedzie jej się świetnie. Grają Julia Kamińska, Piotr Stramowski i Aleksandra Grabowska.",
-      "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/"
+      "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-adam",
@@ -1081,7 +1202,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Film biograficzny o początkach kariery Adama Małysza. Skoczek zmaga się z wymagającym trenerem, brakiem wiary działaczy i własnymi wątpliwościami, a siłę do dalszej walki daje mu Iza.",
-      "url": "https://kino.gizycko.pl/production/adam/"
+      "url": "https://kino.gizycko.pl/production/adam/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-dziki-kon-dziewiec",
@@ -1108,7 +1232,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Czarna komedia Martina McDonagha. W 1973 roku dwaj agenci CIA jadą z Chile na Wyspę Wielkanocną, gdzie wracają do nich dawne sprawy, a zadanie komplikuje znajomość z dwiema studentkami. Grają John Malkovich, Sam Rockwell i Steve Buscemi.",
-      "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/"
+      "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-avengers-doomsday-dubbing",
@@ -1135,7 +1262,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Film Marvela, w którym spotykają się bohaterowie trzech uniwersów. Razem muszą stanąć przeciwko wrogowi groźniejszemu niż wszyscy dotychczasowi, a od wyniku zależy ich los. Wersja z dubbingiem.",
-      "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/"
+      "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-avengers-doomsday-napisy",
@@ -1162,7 +1292,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Film Marvela, w którym spotykają się bohaterowie trzech uniwersów. Razem muszą stanąć przeciwko wrogowi groźniejszemu niż wszyscy dotychczasowi, a od wyniku zależy ich los. Wersja z napisami.",
-      "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/"
+      "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "gizycko-kino-pucio-i-zima",
@@ -1185,7 +1318,10 @@
       "address": "ul. Konarskiego 8, Giżycko",
       "venue": "gck",
       "description": "Seans filmu „Pucio i Zima” dla dzieci w kinie Nowa Fala.",
-      "url": "https://kino.gizycko.pl/production/pucio-i-zima/"
+      "url": "https://kino.gizycko.pl/production/pucio-i-zima/",
+      "sources": [
+        "gizycko-kino"
+      ]
     },
     {
       "id": "olecko-rok-1103",
@@ -1205,6 +1341,9 @@
       "address": "ul. Rzeźnicka, Olecko",
       "description": "Plenerowe powitanie Nowego Roku, tym razem na targowisku „Mój Rynek”, a nie na placu Wolności. Grają DJ Cesare i Tassmański. Potem świętowanie przenosi się do Kina Mazur na bezpłatny koncert orkiestry dętej.",
       "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html",
+      "sources": [
+        "olecko-rok"
+      ],
       "free": true
     },
     {
@@ -1225,7 +1364,10 @@
       "venue": "ole-kino",
       "free": true,
       "description": "Noworoczny koncert Miejskiej Orkiestry Dętej, którą prowadzi Weronika Kordowska. W programie muzyka Johanna Straussa w karnawałowym nastroju.",
-      "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html",
+      "sources": [
+        "olecko-rok"
+      ]
     },
     {
       "id": "olecko-rok-1108",
@@ -1248,7 +1390,10 @@
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
       "description": "Animowana komedia o psotnym kocie z książek Dr. Seussa. Kot Prot próbuje rozweselić rodzeństwo, które ciężko znosi przeprowadzkę do nowego miasta, i zabiera je w szaloną podróż. Film z dubbingiem.",
-      "url": "https://www.rokmg.pl/wydarzenie-1108-kot_prot-szczegoly-9546.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1108-kot_prot-szczegoly-9546.html",
+      "sources": [
+        "olecko-rok"
+      ]
     },
     {
       "id": "olecko-rok-1109",
@@ -1271,7 +1416,10 @@
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
       "description": "Historia powstania „Rocky’ego”. Nieznany i spłukany Sylvester Stallone pisze scenariusz o bokserze i odrzuca duże pieniądze, bo chce sam zagrać główną rolę. Film z napisami.",
-      "url": "https://www.rokmg.pl/wydarzenie-1109-jestem_rocky-szczegoly-9548.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1109-jestem_rocky-szczegoly-9548.html",
+      "sources": [
+        "olecko-rok"
+      ]
     },
     {
       "id": "olecko-rok-1110",
@@ -1298,7 +1446,10 @@
       "address": "Plac Wolności 22, Olecko",
       "venue": "ole-kino",
       "description": "Animacja Disneya dla całej rodziny. Nastoletnia Billie odkrywa, że ma magiczne moce, i razem z mamą trafia do krainy czarownic, gdzie poznaje tajemnice swojej rodziny. Film z polskim dubbingiem.",
-      "url": "https://www.rokmg.pl/wydarzenie-1110-hokus_krolestwo_magii-szczegoly-9550.html"
+      "url": "https://www.rokmg.pl/wydarzenie-1110-hokus_krolestwo_magii-szczegoly-9550.html",
+      "sources": [
+        "olecko-rok"
+      ]
     },
     {
       "id": "olecko-rok-1095",
@@ -1318,6 +1469,9 @@
       "venue": "ole-kino",
       "description": "Kabaret przyjeżdża z programem „Kryzys złotego wieku” o blaskach i cieniach naszych czasów. Są nowe skecze, muzyka na akordeonie i zabawa z publicznością. Występują Marek Gajewski, Wojciech Smyk, Łukasz Adamus i Szczepan Szubzda.",
       "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html",
+      "sources": [
+        "olecko-rok"
+      ],
       "price": "100 zł"
     },
     {
@@ -1335,6 +1489,9 @@
       "venue": "lega",
       "description": "Na basenie czeka tor z przeszkodami na wodzie, na którym można sprawdzić swoją sprawność. Za samą atrakcję nic się nie dopłaca, wystarczy zwykły bilet na pływalnię.",
       "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
+      "sources": [
+        "olecko-mosir"
+      ],
       "price": "potrzebny bilet"
     },
     {
@@ -1355,6 +1512,9 @@
       "venue": "lega",
       "description": "Parkiet hali zamienia się w tor do jazdy na rolkach i wrotkach przy muzyce, dla dzieci i dorosłych. Kółka nie mogą zostawiać śladów na podłodze. Organizator radzi zabrać kask i ochraniacze.",
       "url": "https://mosir.olecko.pl/rolkowisko-w-hali-lega-5/",
+      "sources": [
+        "olecko-mosir"
+      ],
       "price": "20 zł"
     },
     {
@@ -1372,6 +1532,9 @@
       "venue": "lega",
       "description": "Dwa dni gry w ping-ponga dla każdego, kto ma ochotę. Pierwszego dnia grają dzieci, młodzież i osoby z niepełnosprawnościami, drugiego dorośli w kilku grupach wiekowych. Zapisy na miejscu, rakietkę trzeba mieć własną.",
       "url": "https://mosir.olecko.pl/i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku/",
+      "sources": [
+        "olecko-mosir"
+      ],
       "price": "od 10 zł"
     },
     {
@@ -1391,7 +1554,10 @@
       "address": "ul. Park 1, Olecko",
       "venue": "lega",
       "description": "Olecki ośrodek sportu włącza się w finał Wielkiej Orkiestry Świątecznej Pomocy. Program organizator podaje na swoim Facebooku.",
-      "url": "https://fb.me/e/6ENLcAGbI"
+      "url": "https://fb.me/e/6ENLcAGbI",
+      "sources": [
+        "olecko-mosir"
+      ]
     },
     {
       "id": "goldap-dk-powitanie-nowego-roku-2027",
@@ -1411,6 +1577,9 @@
       "venue": "gol-targowisko",
       "description": "Wspólne świętowanie początku roku na targowisku miejskim, z pokazem fajerwerków. Mieszkańców i gości zapraszają starosta gołdapski i burmistrz Gołdapi.",
       "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/",
+      "sources": [
+        "goldap-dk"
+      ],
       "free": true
     },
     {
@@ -1432,6 +1601,9 @@
       "venue": "gol-konkatedra",
       "description": "Koncert kolęd w gołdapskiej konkatedrze, połączony ze wspólnym śpiewaniem. Występują uczestnicy pracowni wokalnej Domu Kultury, których przygotowuje Katarzyna Boruc.",
       "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/",
+      "sources": [
+        "goldap-dk"
+      ],
       "free": true
     },
     {
@@ -1451,7 +1623,10 @@
       "address": "ul. Krótka 2, Gołdap",
       "venue": "gol-dk",
       "description": "Klub pokazuje film „Wiklinowy mąż”, baśniową i zabawną historię o samotności, miłości i byciu sobą. Po projekcji jest rozmowa o filmie.",
-      "url": "https://dkgoldap.pl/aktualnosci/malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans/"
+      "url": "https://dkgoldap.pl/aktualnosci/malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans/",
+      "sources": [
+        "goldap-dk"
+      ]
     },
     {
       "id": "goldap-osir-czerwone-gitary-the-best-of-11-03-2027-hala-osir",
@@ -1471,6 +1646,9 @@
       "venue": "gol-osir",
       "description": "Czerwone Gitary przyjeżdżają z największymi przebojami z 60 lat istnienia zespołu. W programie m.in. „Takie ładne oczy” i „Niebo z moich stron”.",
       "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/",
+      "sources": [
+        "goldap-osir"
+      ],
       "price": "potrzebny bilet"
     }
   ]
