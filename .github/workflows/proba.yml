@@ -1,0 +1,21 @@
+name: Próba odczytu stron
+on:
+  push:
+    branches: [proba-pobierania]
+permissions:
+  contents: write
+jobs:
+  proba:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          node --version > wynik.txt
+          for u in https://www.elk.pl/rss-wydarzenia https://eck.elk.pl/wp-json/my-calendar/v1/events https://mosir.elk.pl/ https://kino.elk.pl/ https://gizycko.pl/imprezy-glowna/ https://kino.gizycko.pl/repertuar/ https://gck.gizycko.pl/ https://www.rokmg.pl/wydarzenia.html https://mosir.olecko.pl/kalendarium https://dkgoldap.pl/wp-json/wp/v2/posts https://osirgoldap.pl/ https://pdk.pisz.pl/ https://mgosir.pisz.pl/aktualnosci/ https://edujyacheabkoftzjxgv.supabase.co/rest/v1/; do
+            curl -sL --retry 2 --max-time 30 -A 'Mozilla/5.0 (compatible; WydarzeniaElk/1.0)' -o /tmp/o -w "%{http_code} %{size_download} %{time_total} $u %{errormsg}\n" "$u" >> wynik.txt || true
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add wynik.txt && git commit -qm 'Wynik próby' && git push -q
