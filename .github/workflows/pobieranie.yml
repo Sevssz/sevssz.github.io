@@ -1,0 +1,45 @@
+name: Pobieranie wydarzeń
+on:
+  schedule:
+    - cron: '41 3 * * 1'
+      timezone: 'Europe/Warsaw'
+    # Druga próba, tylko gdy o 3:41 któraś strona nie odpowiedziała.
+    - cron: '17 6 * * 1'
+      timezone: 'Europe/Warsaw'
+  workflow_dispatch:
+  push:
+    branches: [main, proba-pobierania]
+    paths: [pobieranie/dane/opisy.json, pobieranie/dane/decyzje.json, pobieranie/dane/reczne.json]
+permissions:
+  contents: write
+  pages: write
+concurrency: pobieranie
+jobs:
+  pobieranie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Pobierz wydarzenia
+        id: lista
+        run: |
+          today=$(TZ=Europe/Warsaw date +%F)
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && jq -e --arg d "$today" '(.checkedOn == $d) and ([.read[]?] | length > 0 and all(. == $d))' watpliwosci.json > /dev/null; then
+            echo "Dziś wszystkie strony są już odczytane."; exit 0
+          fi
+          # Nieudane pobieranie nie kończy się błędem, bo GitHub wysłałby e-mail na adres konta. Spóźnioną listę pokazuje panel.
+          node pobieranie/pobieranie.mjs pobieranie/dane events.json || echo "::warning::Lista wydarzeń została bez zmian."
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add events.json watpliwosci.json pobieranie/dane
+          git diff --cached --quiet && exit 0
+          git commit -qm 'Aktualna lista wydarzeń'
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; [ "$i" -lt 3 ] && sleep 5; done
+          git fetch -q && [ "$(git rev-parse HEAD)" = "$(git rev-parse '@{u}')" ]
+          echo "zmiany=tak" >> "$GITHUB_OUTPUT"
+      # Zmiany zapisane przez GitHuba same nie publikują strony, trzeba o to poprosić.
+      - name: Opublikuj stronę
+        if: steps.lista.outputs.zmiany == 'tak'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
