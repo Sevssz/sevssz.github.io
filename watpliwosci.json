@@ -151,5 +151,20 @@
         "brak godziny"
       ]
     }
-  ]
+  ],
+  "read": {
+    "eck": "2027-01-01",
+    "miasto": "2027-01-01",
+    "mosir": "2027-01-01",
+    "kino": "2027-01-01",
+    "gizycko": "2027-01-01",
+    "gizycko-kino": "2027-01-01",
+    "gizycko-gck": "2027-01-01",
+    "olecko-rok": "2027-01-01",
+    "olecko-mosir": "2027-01-01",
+    "goldap-dk": "2027-01-01",
+    "goldap-osir": "2027-01-01",
+    "pisz-pdk": "2027-01-01",
+    "pisz-mgosir": "2027-01-01"
+  }
 }

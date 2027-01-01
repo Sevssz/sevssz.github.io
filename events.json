@@ -444,7 +444,8 @@
       "venue": "wie",
       "description": "Walentynkowy pokaz burleski w restauracji. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go w restauracji.",
       "url": "https://elkogloszenia.pl/wydarzenia/230508/burleska-by-rose-de-noir-w-restauracji-miedzy-wierszami",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "99 zł"
     },
     {
       "id": "jazz-meeting-myrczek",
@@ -598,7 +599,8 @@
       "venue": "ryd",
       "description": "Koncert w Hotelu Rydzewski. Termin pochodzi z serwisu ogłoszeniowego, więc potwierdź go u organizatora.",
       "url": "https://elkogloszenia.pl/wydarzenia/229482/oczarowanie",
-      "town": "Ełk"
+      "town": "Ełk",
+      "price": "120 zł"
     },
     {
       "id": "siesta-w-drodze",
@@ -696,7 +698,7 @@
       "sources": [
         "eck"
       ],
-      "price": "potrzebny bilet"
+      "price": "30 zł"
     },
     {
       "id": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
@@ -720,6 +722,30 @@
       "venue": "eck",
       "description": "Nowy program jednego z najbardziej znanych polskich kabaretów. Ani Mru-Mru bierze na warsztat absurdy codziennego życia, na które na co dzień nie zwracamy już uwagi.",
       "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/",
+      "sources": [
+        "eck"
+      ],
+      "price": "potrzebny bilet"
+    },
+    {
+      "id": "eck-grzegorz-dolniak-stand-up-eldorado",
+      "title": "Grzegorz Dolniak Stand-up „Eldorado”",
+      "categories": [
+        "standup"
+      ],
+      "dates": [
+        {
+          "date": "2027-05-10",
+          "time": "19:00"
+        }
+      ],
+      "hours": "19:00–20:00",
+      "town": "Ełk",
+      "place": "Ełckie Centrum Kultury",
+      "address": "ul. Wojska Polskiego 47, Ełk",
+      "venue": "eck",
+      "description": "Wieczór stand-upu. Grzegorz Dolniak przyjeżdża do Ełku ze swoim programem „Eldorado”.",
+      "url": "https://eck.elk.pl/grzegorz-dolniak-stand-up-eldorado/",
       "sources": [
         "eck"
       ],

@@ -1,0 +1,27 @@
+{
+  "today": "2027-01-01",
+  "published": true,
+  "events": 59,
+  "previous": 58,
+  "perSource": {
+    "eck": 17,
+    "miasto": 12,
+    "mosir": 8,
+    "kino": 14,
+    "gizycko": 3,
+    "gizycko-kino": 52,
+    "gizycko-gck": 2,
+    "olecko-rok": 10,
+    "olecko-mosir": 6,
+    "goldap-dk": 3,
+    "goldap-osir": 2,
+    "pisz-pdk": 0,
+    "pisz-mgosir": 0
+  },
+  "stopped": [],
+  "failures": [],
+  "newDoubts": [],
+  "openDoubts": 8,
+  "newNotices": [],
+  "withoutDescription": []
+}

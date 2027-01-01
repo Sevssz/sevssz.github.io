@@ -1,7 +1,7 @@
 {
   "sources": {
     "eck": {
-      "fetchedOn": "2026-12-29",
+      "fetchedOn": "2027-01-01",
       "events": [
         {
           "key": "eck-wystawa-linorytow-marka-turkota-niezwykle-spotkania",
@@ -15,17 +15,6 @@
           "kind": "Wystawa",
           "free": true,
           "url": "https://eck.elk.pl/wystawa-linorytow-marka-turkota-niezwykle-spotkania/"
-        },
-        {
-          "key": "eck-gala-sylwestrowa2026",
-          "source": "eck",
-          "title": "Gala Sylwestrowa",
-          "date": "2026-12-31",
-          "time": "21:00",
-          "endDate": "2026-12-31",
-          "place": "Sala widowiskowa",
-          "kind": "Koncert",
-          "url": "https://eck.elk.pl/gala-sylwestrowa2026/"
         },
         {
           "key": "eck-sylwester-miejski-w-elku",
@@ -206,6 +195,18 @@
           "place": "Sala widowiskowa",
           "kind": "Inne",
           "url": "https://eck.elk.pl/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka/"
+        },
+        {
+          "key": "eck-grzegorz-dolniak-stand-up-eldorado",
+          "source": "eck",
+          "title": "Grzegorz Dolniak Stand-up ”Eldorado”",
+          "date": "2027-05-10",
+          "time": "19:00",
+          "endDate": "2027-05-10",
+          "endTime": "20:00",
+          "place": "Sala widowiskowa",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/grzegorz-dolniak-stand-up-eldorado/"
         }
       ]
     },
@@ -1377,6 +1378,15 @@
       "fetchedOn": "2027-01-01",
       "events": [
         {
+          "key": "gizycko-noworoczne-zwiedzanie-gizycka",
+          "source": "gizycko",
+          "town": "Giżycko",
+          "title": "Noworoczne zwiedzanie Giżycka",
+          "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
+          "date": "2027-01-01",
+          "time": "15:00"
+        },
+        {
           "key": "gizycko-zimowa-liga-halowa-gizycko-2026",
           "source": "gizycko",
           "town": "Giżycko",
@@ -1388,15 +1398,6 @@
           "endTime": "16:00",
           "place": "Hala Sportowa SP.4",
           "unsure": "trwa wiele tygodni, ale może nie odbywać się codziennie"
-        },
-        {
-          "key": "gizycko-noworoczne-zwiedzanie-gizycka",
-          "source": "gizycko",
-          "town": "Giżycko",
-          "title": "Noworoczne zwiedzanie Giżycka",
-          "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
-          "date": "2027-01-01",
-          "time": "15:00"
         },
         {
           "key": "gizycko-xiv-orszak-trzech-kroli",
@@ -1520,7 +1521,8 @@
     "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02",
     "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03": "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03",
     "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09": "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09",
-    "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31": "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31"
+    "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31": "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31",
+    "eck-grzegorz-dolniak-stand-up-eldorado": "eck-grzegorz-dolniak-stand-up-eldorado"
   },
   "reported": [
     "mosir-rajd-rowerowy-wasopad-2027|2027-11-15|brak miejsca;brak godziny",
