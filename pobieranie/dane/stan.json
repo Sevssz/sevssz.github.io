@@ -1,0 +1,1538 @@
+{
+  "sources": {
+    "eck": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "eck-wystawa-linorytow-marka-turkota-niezwykle-spotkania",
+          "source": "eck",
+          "title": "Wystawa linorytów Marka Turkota ,,Niezwykłe spotkania”",
+          "date": "2026-12-11",
+          "time": "9:00",
+          "endDate": "2027-01-17",
+          "endTime": "19:00",
+          "place": "Galeria Ślad",
+          "kind": "Wystawa",
+          "free": true,
+          "url": "https://eck.elk.pl/wystawa-linorytow-marka-turkota-niezwykle-spotkania/"
+        },
+        {
+          "key": "eck-sylwester-miejski-w-elku",
+          "source": "eck",
+          "title": "Sylwester Miejski w Ełku",
+          "date": "2026-12-31",
+          "time": "23:00",
+          "endDate": "2026-12-31",
+          "place": "Pl. Jana Pawła II",
+          "kind": "Inne",
+          "free": true,
+          "url": "https://eck.elk.pl/sylwester-miejski-w-elku/"
+        },
+        {
+          "key": "eck-koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia",
+          "source": "eck",
+          "title": "Koncert kolęd ”Od serca do ucha – kolędy, które łączą pokolenia”",
+          "date": "2027-01-09",
+          "time": "17:00",
+          "endDate": "2027-01-09",
+          "endTime": "18:20",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia/"
+        },
+        {
+          "key": "eck-koncert-choru-gospelk-obietnica-sie-spelnila",
+          "source": "eck",
+          "title": "Koncert Chóru GospElk „Obietnica się spełniła”",
+          "date": "2027-01-10",
+          "time": "17:00",
+          "endDate": "2027-01-10",
+          "endTime": "18:30",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-choru-gospelk-obietnica-sie-spelnila/"
+        },
+        {
+          "key": "eck-spektakl-pulapka",
+          "source": "eck",
+          "title": "Spektakl ”Pułapka”",
+          "date": "2027-01-15",
+          "time": "16:30",
+          "endDate": "2027-01-15",
+          "endTime": "18:30",
+          "place": "Sala widowiskowa",
+          "kind": "Teatr",
+          "url": "https://eck.elk.pl/spektakl-pulapka/"
+        },
+        {
+          "key": "eck-spektakl-pulapka-2",
+          "source": "eck",
+          "title": "Spektakl ,,Pułapka”",
+          "date": "2027-01-15",
+          "time": "19:30",
+          "endDate": "2027-01-15",
+          "endTime": "21:30",
+          "place": "Sala widowiskowa",
+          "kind": "Teatr",
+          "url": "https://eck.elk.pl/spektakl-pulapka-2/"
+        },
+        {
+          "key": "eck-koncert-jazz-meeting-2027-luis-nubiola-the-atlantic-collective",
+          "source": "eck",
+          "title": "Koncert Jazz Meeting 2027 – Luis Nubiola &amp; the Atlantic Collective",
+          "date": "2027-01-16",
+          "time": "19:00",
+          "endDate": "2027-01-16",
+          "endTime": "20:30",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-jazz-meeting-2027-luis-nubiola-the-atlantic-collective/"
+        },
+        {
+          "key": "eck-stara-nowa-pastoralka-teatr-klasyki-polskiej",
+          "source": "eck",
+          "title": "STARA-NOWA PASTORAŁKA – Teatr Klasyki Polskiej",
+          "date": "2027-01-24",
+          "time": "18:00",
+          "endDate": "2027-01-24",
+          "endTime": "19:00",
+          "place": "Sala widowiskowa",
+          "kind": "Teatr",
+          "url": "https://eck.elk.pl/stara-nowa-pastoralka-teatr-klasyki-polskiej/"
+        },
+        {
+          "key": "eck-karnawalowa-potancowka",
+          "source": "eck",
+          "title": "Karnawałowa Potańcówka",
+          "date": "2027-01-27",
+          "time": "17:00",
+          "endDate": "2027-01-27",
+          "endTime": "21:00",
+          "place": "sala Zebra",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/karnawalowa-potancowka/"
+        },
+        {
+          "key": "eck-koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
+          "source": "eck",
+          "title": "Koncert Jazz Meeting 2027 – Wojciech Myrczek – „Nowy Śpiewnik Komedy”",
+          "date": "2027-02-12",
+          "time": "19:00",
+          "endDate": "2027-02-12",
+          "endTime": "20:30",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy/"
+        },
+        {
+          "key": "eck-koncert-meskie-brzmienia",
+          "source": "eck",
+          "title": "Koncert Męskie brzmienia",
+          "date": "2027-02-14",
+          "time": "15:00",
+          "endDate": "2027-02-14",
+          "endTime": "16:20",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-meskie-brzmienia/"
+        },
+        {
+          "key": "eck-koncert-meskie-brzmienia-18",
+          "source": "eck",
+          "title": "Koncert Męskie brzmienia",
+          "date": "2027-02-14",
+          "time": "18:00",
+          "endDate": "2027-02-14",
+          "endTime": "19:20",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/koncert-meskie-brzmienia-18/"
+        },
+        {
+          "key": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
+          "source": "eck",
+          "title": "Kabaret Ani Mru-Mru – program pt. „Mniej więcej”",
+          "date": "2027-03-07",
+          "time": "16:00",
+          "endDate": "2027-03-07",
+          "endTime": "17:30",
+          "place": "Sala widowiskowa",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej/"
+        },
+        {
+          "key": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej-2",
+          "source": "eck",
+          "title": "Kabaret Ani Mru-Mru – program pt. „Mniej więcej”",
+          "date": "2027-03-07",
+          "time": "19:00",
+          "endDate": "2027-03-07",
+          "endTime": "20:30",
+          "place": "Sala widowiskowa",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/kabaret-ani-mru-mru-program-pt-mniej-wiecej-2/"
+        },
+        {
+          "key": "eck-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
+          "source": "eck",
+          "title": "Siesta w drodze OLA JAS &amp; LUIZ CARACOL Z ZESPOŁEM",
+          "date": "2027-04-22",
+          "time": "18:00",
+          "endDate": "2027-04-22",
+          "endTime": "19:30",
+          "place": "Sala widowiskowa",
+          "kind": "Koncert",
+          "url": "https://eck.elk.pl/siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem/"
+        },
+        {
+          "key": "eck-v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka",
+          "source": "eck",
+          "title": "V MIĘDZYNARODOWY KONKURS WOKALNY IM. STANISŁAWA JOPKA",
+          "date": "2027-04-27",
+          "time": "12:00",
+          "endDate": "2027-04-27",
+          "endTime": "13:00",
+          "place": "Sala widowiskowa",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka/"
+        },
+        {
+          "key": "eck-grzegorz-dolniak-stand-up-eldorado",
+          "source": "eck",
+          "title": "Grzegorz Dolniak Stand-up ”Eldorado”",
+          "date": "2027-05-10",
+          "time": "19:00",
+          "endDate": "2027-05-10",
+          "endTime": "20:00",
+          "place": "Sala widowiskowa",
+          "kind": "Inne",
+          "url": "https://eck.elk.pl/grzegorz-dolniak-stand-up-eldorado/"
+        }
+      ]
+    },
+    "mosir": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "mosir-rajd-rowerowy-wasopad-2027",
+          "source": "mosir",
+          "title": "Rajd rowerowy Wąsopad",
+          "date": "2027-11-15",
+          "url": "https://mosir.elk.pl/imprezy/rowerowy-wasopad-zrobmy-cos-dla-jaj/"
+        },
+        {
+          "key": "mosir-puchar-polski-w-kolarstwie-przelajowym-2027",
+          "source": "mosir",
+          "title": "Puchar Polski w Kolarstwie Przełajowym",
+          "date": "2027-12-12",
+          "endDate": "2027-12-13",
+          "url": "https://mosir.elk.pl/imprezy/puchar-polski-w-kolarstwie-przelajowym/"
+        },
+        {
+          "key": "mosir-elcka-zmarzlina-2027-2027",
+          "source": "mosir",
+          "title": "EŁCKA ZMARZLINA 2027",
+          "date": "2027-01-09",
+          "url": "https://mosir.elk.pl/imprezy/elcka-zmarzlina-2027-2/"
+        },
+        {
+          "key": "mosir-wystep-kabaret-smile-contra-2027",
+          "source": "mosir",
+          "title": "Występ kabaret – SMILE „CONTRA”",
+          "date": "2027-01-23",
+          "url": "https://mosir.elk.pl/kalendarz-imprez/"
+        },
+        {
+          "key": "mosir-policz-sie-z-cukrzyca-wosp-2027",
+          "source": "mosir",
+          "title": "Policz się z cukrzycą – WOŚP",
+          "date": "2027-01-31",
+          "url": "https://mosir.elk.pl/kalendarz-imprez/"
+        },
+        {
+          "key": "mosir-xx-kapiel-dla-odwaznych-winter-rope-elk-2027",
+          "source": "mosir",
+          "title": "XX Kąpiel dla odważnych/Winter Rope Ełk",
+          "date": "2027-02-14",
+          "url": "https://mosir.elk.pl/kalendarz-imprez/"
+        },
+        {
+          "key": "mosir-plywanie-zimowe-2027",
+          "source": "mosir",
+          "title": "Pływanie zimowe",
+          "date": "2027-02-27",
+          "url": "https://mosir.elk.pl/kalendarz-imprez/"
+        },
+        {
+          "key": "mosir-tropem-wilczym-2027",
+          "source": "mosir",
+          "title": "Tropem Wilczym",
+          "date": "2027-02-28",
+          "url": "https://mosir.elk.pl/imprezy/tropem-wilczym-2/"
+        }
+      ]
+    },
+    "kino": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "kino-hokus-krolestwo-magii",
+          "source": "kino",
+          "title": "Hokus: Królestwo magii",
+          "date": "2027-01-02",
+          "time": "11:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+        },
+        {
+          "key": "kino-hokus-krolestwo-magii",
+          "source": "kino",
+          "title": "Hokus: Królestwo magii",
+          "date": "2027-01-02",
+          "time": "13:30",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+        },
+        {
+          "key": "kino-diuna-czesc-trzecia",
+          "source": "kino",
+          "title": "Diuna: Część trzecia",
+          "date": "2027-01-02",
+          "time": "16:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+        },
+        {
+          "key": "kino-dziki-kon-dziewiec",
+          "source": "kino",
+          "title": "Dziki koń dziewięć",
+          "date": "2027-01-02",
+          "time": "19:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+        },
+        {
+          "key": "kino-hokus-krolestwo-magii",
+          "source": "kino",
+          "title": "Hokus: Królestwo magii",
+          "date": "2027-01-03",
+          "time": "11:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+        },
+        {
+          "key": "kino-hokus-krolestwo-magii",
+          "source": "kino",
+          "title": "Hokus: Królestwo magii",
+          "date": "2027-01-03",
+          "time": "13:30",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/hokus-krolestwo-magii/"
+        },
+        {
+          "key": "kino-diuna-czesc-trzecia",
+          "source": "kino",
+          "title": "Diuna: Część trzecia",
+          "date": "2027-01-03",
+          "time": "16:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+        },
+        {
+          "key": "kino-dziki-kon-dziewiec",
+          "source": "kino",
+          "title": "Dziki koń dziewięć",
+          "date": "2027-01-03",
+          "time": "19:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+        },
+        {
+          "key": "kino-diuna-czesc-trzecia",
+          "source": "kino",
+          "title": "Diuna: Część trzecia",
+          "date": "2027-01-04",
+          "time": "19:30",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+        },
+        {
+          "key": "kino-dziki-kon-dziewiec",
+          "source": "kino",
+          "title": "Dziki koń dziewięć",
+          "date": "2027-01-04",
+          "time": "17:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+        },
+        {
+          "key": "kino-diuna-czesc-trzecia",
+          "source": "kino",
+          "title": "Diuna: Część trzecia",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+        },
+        {
+          "key": "kino-dziki-kon-dziewiec",
+          "source": "kino",
+          "title": "Dziki koń dziewięć",
+          "date": "2027-01-05",
+          "time": "17:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+        },
+        {
+          "key": "kino-diuna-czesc-trzecia",
+          "source": "kino",
+          "title": "Diuna: Część trzecia",
+          "date": "2027-01-07",
+          "time": "19:30",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/diuna-czesc-trzecia/"
+        },
+        {
+          "key": "kino-dziki-kon-dziewiec",
+          "source": "kino",
+          "title": "Dziki koń dziewięć",
+          "date": "2027-01-07",
+          "time": "17:00",
+          "place": "Kino ECK",
+          "kind": "Kino",
+          "url": "https://kino.elk.pl/film/dziki-kon-dziewiec/"
+        }
+      ]
+    },
+    "miasto": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "miasto-4352",
+          "source": "miasto",
+          "title": "V Międzynarodowy Konkurs Wokalny im. Stanisława Jopka",
+          "date": "2027-04-27",
+          "time": "12:00",
+          "endDate": "2027-04-27",
+          "endTime": "16:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4352/v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4319",
+          "source": "miasto",
+          "title": "Koncert SIESTA w drodze: OLA JAS & LUIZ CARACOL Z ZESPOŁEM",
+          "date": "2027-04-22",
+          "time": "18:00",
+          "endDate": "2027-04-22",
+          "endTime": "19:30",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4319/koncert-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4367",
+          "source": "miasto",
+          "title": "Koncert Jazz Meeting 2027 – Wojciech Myrczek – „Nowy Śpiewnik Komedy”",
+          "date": "2027-02-12",
+          "time": "19:00",
+          "endDate": "2027-02-12",
+          "endTime": "20:30",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4367/koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy",
+          "place": "Ełckie Centrum Kultury, sala widowiskowa"
+        },
+        {
+          "key": "miasto-4332",
+          "source": "miasto",
+          "title": "STARA-NOWA PASTORAŁKA – Teatr Klasyki Polskiej",
+          "date": "2027-01-24",
+          "time": "18:00",
+          "endDate": "2027-01-24",
+          "endTime": "20:15",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4332/stara-nowa-pastoralka-teatr-klasyki-polskiej",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4365",
+          "source": "miasto",
+          "title": "Luis Nubiola & the Atlantic Collective | Jazz Meeting 2027",
+          "date": "2027-01-16",
+          "time": "19:00",
+          "endDate": "2027-01-16",
+          "endTime": "20:30",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4365/luis-nubiola-the-atlantic-collective-jazz-meeting-2027",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4362",
+          "source": "miasto",
+          "title": "Koncert Chóru GospElk „Obietnica się spełniła”",
+          "date": "2027-01-10",
+          "time": "17:00",
+          "endDate": "2027-01-10",
+          "endTime": "18:30",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4362/koncert-choru-gospelk-obietnica-sie-spelnila",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4359",
+          "source": "miasto",
+          "title": "Koncert kolęd ”Od serca do ucha – kolędy, które łączą pokolenia”",
+          "date": "2027-01-09",
+          "time": "17:00",
+          "endDate": "2027-01-09",
+          "endTime": "18:30",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4359/koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4303",
+          "source": "miasto",
+          "title": "Ełcka Zmarzlina 2027",
+          "date": "2027-01-09",
+          "time": "8:00",
+          "endDate": "2027-01-09",
+          "endTime": "23:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4303/elcka-zmarzlina-2027",
+          "place": "Ełk"
+        },
+        {
+          "key": "miasto-4368",
+          "source": "miasto",
+          "title": "Sylwester Miejski w Ełku",
+          "date": "2026-12-31",
+          "time": "23:00",
+          "endDate": "2027-01-01",
+          "endTime": "1:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4368/sylwester-miejski-w-elku",
+          "place": "Plac Jana Pawła II"
+        },
+        {
+          "key": "miasto-4366",
+          "source": "miasto",
+          "title": "Gala Sylwestrowa",
+          "date": "2026-12-31",
+          "time": "21:00",
+          "endDate": "2027-01-01",
+          "endTime": "1:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4366/gala-sylwestrowa",
+          "place": "sala widowiskowa"
+        },
+        {
+          "key": "miasto-4356",
+          "source": "miasto",
+          "title": "Wystawa w MHE: Jaćwieskie eldorado",
+          "date": "2026-12-12",
+          "time": "12:00",
+          "endDate": "2027-02-28",
+          "endTime": "17:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4356/wystawa-w-mhe-jacwieskie-eldorado",
+          "place": "Muzeum Historyczne w Ełku"
+        },
+        {
+          "key": "miasto-4361",
+          "source": "miasto",
+          "title": "Wystawa linorytów Marka Turkota ,,Niezwykłe spotkania”",
+          "date": "2026-12-11",
+          "time": "9:00",
+          "endDate": "2027-01-17",
+          "endTime": "19:00",
+          "url": "https://www.elk.pl/wydarzenia-wpis/4361/wystawa-linorytow-marka-turkota-niezwykle-spotkania",
+          "place": "Galeria Ślad"
+        }
+      ]
+    },
+    "olecko-rok": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "olecko-rok-1103",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "OLECKO ŚWIĘTUJE NOWY ROK 2027!",
+          "url": "https://www.rokmg.pl/wydarzenie-1103-olecko_swietuje_nowy_rok_2027-szczegoly-9518.html",
+          "date": "2027-01-01",
+          "time": "16:00",
+          "place": "targowisko miejskie \"Mój Rynek\"",
+          "kind": "Koncert, Widowisko, Impreza plenerowa"
+        },
+        {
+          "key": "olecko-rok-1102",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "NOWY ROK WARTO ROZPOCZĄĆ PRZY DOBREJ MUZYCE!",
+          "url": "https://www.rokmg.pl/wydarzenie-1102-nowy_rok_warto_rozpoczac_przy_dobrej-szczegoly-9515.html",
+          "date": "2027-01-01",
+          "time": "18:00",
+          "place": "sala \"Kina Mazur\"",
+          "kind": "Koncert, Widowisko"
+        },
+        {
+          "key": "olecko-rok-1108",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "KOT PROT",
+          "url": "https://www.rokmg.pl/wydarzenie-1108-kot_prot-szczegoly-9546.html",
+          "date": "2027-01-02",
+          "time": "17:00",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1109",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "JESTEM ROCKY",
+          "url": "https://www.rokmg.pl/wydarzenie-1109-jestem_rocky-szczegoly-9548.html",
+          "date": "2027-01-02",
+          "time": "19:00",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1110",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "HOKUS: KRÓLESTWO MAGII",
+          "url": "https://www.rokmg.pl/wydarzenie-1110-hokus_krolestwo_magii-szczegoly-9550.html",
+          "date": "2027-01-08",
+          "time": "16:30",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1095",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "KABARET TRZECIA STRONA MEDALU",
+          "url": "https://www.rokmg.pl/wydarzenie-1095-kabaret_trzecia_strona_medalu-szczegoly-9495.html",
+          "date": "2027-04-10",
+          "time": "16:00",
+          "place": "sala \"Kina Mazur\"",
+          "kind": "Kabaret"
+        },
+        {
+          "key": "olecko-rok-1108",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "KOT PROT",
+          "url": "https://www.rokmg.pl/wydarzenie-1108-kot_prot-szczegoly-9546.html",
+          "date": "2027-01-03",
+          "time": "17:00",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1109",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "JESTEM ROCKY",
+          "url": "https://www.rokmg.pl/wydarzenie-1109-jestem_rocky-szczegoly-9548.html",
+          "date": "2027-01-03",
+          "time": "19:00",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1110",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "HOKUS: KRÓLESTWO MAGII",
+          "url": "https://www.rokmg.pl/wydarzenie-1110-hokus_krolestwo_magii-szczegoly-9550.html",
+          "date": "2027-01-09",
+          "time": "16:30",
+          "place": "kino Mazur",
+          "kind": "Film"
+        },
+        {
+          "key": "olecko-rok-1110",
+          "source": "olecko-rok",
+          "town": "Olecko",
+          "title": "HOKUS: KRÓLESTWO MAGII",
+          "url": "https://www.rokmg.pl/wydarzenie-1110-hokus_krolestwo_magii-szczegoly-9550.html",
+          "date": "2027-01-10",
+          "time": "16:30",
+          "place": "kino Mazur",
+          "kind": "Film"
+        }
+      ]
+    },
+    "gizycko-kino": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "gizycko-kino-diuna-czesc-3-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DIUNA CZĘŚĆ 3 NAPISY",
+          "date": "2027-01-02",
+          "time": "20:00",
+          "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-diuna-czesc-3-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DIUNA CZĘŚĆ 3 DUBBING",
+          "date": "2027-01-03",
+          "time": "14:10",
+          "url": "https://kino.gizycko.pl/production/diuna-czesc-3-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-wiedzmin",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "WIEDŹMIN",
+          "date": "2027-01-03",
+          "time": "17:00",
+          "url": "https://kino.gizycko.pl/production/wiedzmin/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-diuna-czesc-3-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DIUNA CZĘŚĆ 3 NAPISY",
+          "date": "2027-01-03",
+          "time": "19:30",
+          "url": "https://kino.gizycko.pl/production/diuna-czesc-3-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-andre-rieu-pada-snieg",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANDRE RIEU: PADA ŚNIEG",
+          "date": "2027-01-06",
+          "time": "17:00",
+          "url": "https://kino.gizycko.pl/production/andre-rieu-pada-snieg/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-08",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-08",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-08",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-08",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-09",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-09",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-09",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-09",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-10",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-10",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-10",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-10",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-15",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-15",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-15",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-15",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-16",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-16",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-16",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-16",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-17",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA DUBBING",
+          "date": "2027-01-17",
+          "time": "16:00",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-17",
+          "time": "18:15",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "JUMANJI: WIELKA UCIECZKA NAPISY",
+          "date": "2027-01-17",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/jumanji-wielka-ucieczka-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-22",
+          "time": "13:50",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-22",
+          "time": "15:50",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-22",
+          "time": "18:00",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-dziki-kon-dziewiec",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DZIKI KOŃ DZIEWIĘĆ",
+          "date": "2027-01-22",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-23",
+          "time": "13:50",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-23",
+          "time": "15:50",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-23",
+          "time": "18:00",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-dziki-kon-dziewiec",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DZIKI KOŃ DZIEWIĘĆ",
+          "date": "2027-01-23",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-angry-birds-3",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ANGRY BIRDS 3",
+          "date": "2027-01-24",
+          "time": "13:50",
+          "url": "https://kino.gizycko.pl/production/angry-birds-3/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-narzeczony-na-niby-2",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "NARZECZONY NA NIBY 2",
+          "date": "2027-01-24",
+          "time": "15:50",
+          "url": "https://kino.gizycko.pl/production/narzeczony-na-niby-2/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-24",
+          "time": "18:00",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-dziki-kon-dziewiec",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "DZIKI KOŃ DZIEWIĘĆ",
+          "date": "2027-01-24",
+          "time": "20:15",
+          "url": "https://kino.gizycko.pl/production/dziki-kon-dziewiec/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY DUBBING",
+          "date": "2027-01-29",
+          "time": "15:00",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-29",
+          "time": "17:50",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY NAPISY",
+          "date": "2027-01-29",
+          "time": "20:10",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-pucio-i-zima",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "PUCIO I ZIMA",
+          "date": "2027-01-30",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/pucio-i-zima/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY DUBBING",
+          "date": "2027-01-30",
+          "time": "15:00",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-30",
+          "time": "17:50",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY NAPISY",
+          "date": "2027-01-30",
+          "time": "20:10",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-pucio-i-zima",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "PUCIO I ZIMA",
+          "date": "2027-01-31",
+          "time": "14:00",
+          "url": "https://kino.gizycko.pl/production/pucio-i-zima/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-dubbing",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY DUBBING",
+          "date": "2027-01-31",
+          "time": "15:00",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-dubbing/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-adam",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "ADAM",
+          "date": "2027-01-31",
+          "time": "17:50",
+          "url": "https://kino.gizycko.pl/production/adam/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        },
+        {
+          "key": "gizycko-kino-avengers-doomsday-napisy",
+          "source": "gizycko-kino",
+          "town": "Giżycko",
+          "title": "AVENGERS DOOMSDAY NAPISY",
+          "date": "2027-01-31",
+          "time": "20:10",
+          "url": "https://kino.gizycko.pl/production/avengers-doomsday-napisy/",
+          "place": "Kino Nowa Fala",
+          "kind": "Kino"
+        }
+      ]
+    },
+    "pisz-mgosir": {
+      "fetchedOn": "2027-01-01",
+      "events": []
+    },
+    "goldap-osir": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "goldap-osir-xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027",
+          "source": "goldap-osir",
+          "town": "Gołdap",
+          "title": "XXXI BIEG JAĆWINGÓW",
+          "kind": "XXXI BIEG JAĆWINGÓW – GOŁDAP | 30–31 STYCZNIA 2027 🎿",
+          "url": "https://osirgoldap.pl/xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027-%f0%9f%8e%bf/",
+          "date": "2027-01-30",
+          "endDate": "2027-01-31"
+        },
+        {
+          "key": "goldap-osir-czerwone-gitary-the-best-of-11-03-2027-hala-osir",
+          "source": "goldap-osir",
+          "town": "Gołdap",
+          "title": "Czerwone Gitary – The Best Of",
+          "kind": "Czerwone Gitary – The Best Of – 11.03.2027 Hala OSiR koncert",
+          "url": "https://osirgoldap.pl/czerwone-gitary-the-best-of-11-03-2027-hala-osir/",
+          "date": "2027-03-11",
+          "time": "19:00",
+          "place": "Hala OSiR"
+        }
+      ]
+    },
+    "pisz-pdk": {
+      "fetchedOn": "2027-01-01",
+      "events": []
+    },
+    "gizycko-gck": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "gizycko-gck-wielkie-koledowanie-w-gck-zapraszamy-14-stycznia",
+          "source": "gizycko-gck",
+          "town": "Giżycko",
+          "title": "Wielkie Kolędowanie w GCK",
+          "kind": "Wielkie Kolędowanie w GCK – zapraszamy 14 stycznia! koncert",
+          "url": "https://gck.gizycko.pl/wielkie-koledowanie-w-gck-zapraszamy-14-stycznia/",
+          "date": "2027-01-14",
+          "time": "18:00",
+          "place": "Giżyckie Centrum Kultury",
+          "free": true
+        },
+        {
+          "key": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
+          "source": "gizycko-gck",
+          "town": "Giżycko",
+          "title": "Koncert Noworoczny / Quatro Cartas – Muzyka z Czterech Stron Świata",
+          "kind": "Koncert Noworoczny / Quatro Cartas – Muzyka z Czterech Stron Świata koncert",
+          "url": "https://gck.gizycko.pl/koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata/",
+          "date": "2027-01-02",
+          "time": "17:00",
+          "place": "Giżyckie Centrum Kultury"
+        }
+      ]
+    },
+    "olecko-mosir": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "olecko-mosir-tenisowe-powitanie-nowego-roku-2027-01-01",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "Tenisowe powitanie Nowego Roku",
+          "date": "2027-01-01",
+          "url": "https://mosir.olecko.pl/tenisowe-powitanie-nowego-roku-3/",
+          "place": "Hala Lega",
+          "time": "16:00",
+          "unsure": "na stronie jest informacja o odwołaniu"
+        },
+        {
+          "key": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "Wodny tor przeszkód na pływalni MOSiR Olecko",
+          "date": "2027-01-02",
+          "url": "https://mosir.olecko.pl/wodny-tor-przeszkod-na-plywalni-mosir-olecko/",
+          "endDate": "2027-01-03",
+          "place": "Pływalnia MOSiR",
+          "openHours": true
+        },
+        {
+          "key": "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "Rolkowisko w Hali Lega",
+          "date": "2027-01-03",
+          "url": "https://mosir.olecko.pl/rolkowisko-w-hali-lega-5/",
+          "place": "Hala Lega",
+          "time": "17:00"
+        },
+        {
+          "key": "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "I Otwarty Turniej Tenisa Stołowego o Puchar Dyrektora MOSiR w Olecku",
+          "date": "2027-01-09",
+          "url": "https://mosir.olecko.pl/i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku/",
+          "endDate": "2027-01-10",
+          "place": "Hala Lega w Olecku, ul. Park 1",
+          "time": "9:00"
+        },
+        {
+          "key": "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "MOSIR Olecko gra z WOŚP",
+          "date": "2027-01-31",
+          "url": "https://fb.me/e/6ENLcAGbI"
+        },
+        {
+          "key": "olecko-mosir-otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki-2027-03-13",
+          "source": "olecko-mosir",
+          "town": "Olecko",
+          "title": "Otyliada 2027. XII Ogólnopolski Nocny Maraton Pływacki",
+          "date": "2027-03-13",
+          "url": "https://mosir.olecko.pl/otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki/",
+          "endDate": "2027-03-14",
+          "place": "Hala Lega"
+        }
+      ]
+    },
+    "gizycko": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "gizycko-noworoczne-zwiedzanie-gizycka",
+          "source": "gizycko",
+          "town": "Giżycko",
+          "title": "Noworoczne zwiedzanie Giżycka",
+          "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
+          "date": "2027-01-01",
+          "time": "15:00"
+        },
+        {
+          "key": "gizycko-zimowa-liga-halowa-gizycko-2026",
+          "source": "gizycko",
+          "town": "Giżycko",
+          "title": "Zimowa Liga Halowa Giżycko 2026",
+          "url": "https://gizycko.pl/zimowa-liga-halowa-gizycko-2026-/",
+          "date": "2026-11-29",
+          "time": "16:00",
+          "endDate": "2027-03-02",
+          "endTime": "16:00",
+          "place": "Hala Sportowa SP.4",
+          "unsure": "trwa wiele tygodni, ale może nie odbywać się codziennie"
+        },
+        {
+          "key": "gizycko-xiv-orszak-trzech-kroli",
+          "source": "gizycko",
+          "town": "Giżycko",
+          "title": "XIV Orszak Trzech Króli",
+          "url": "https://gizycko.pl/xiv-orszak-trzech-kroli/",
+          "date": "2027-01-06",
+          "time": "12:30"
+        }
+      ]
+    },
+    "goldap-dk": {
+      "fetchedOn": "2027-01-01",
+      "events": [
+        {
+          "key": "goldap-dk-powitanie-nowego-roku-2027",
+          "source": "goldap-dk",
+          "town": "Gołdap",
+          "title": "Powitanie Nowego Roku 2027!",
+          "kind": "Powitanie Nowego Roku 2027!",
+          "url": "https://dkgoldap.pl/aktualnosci/powitanie-nowego-roku-2027/",
+          "date": "2027-01-01",
+          "time": "19:00",
+          "place": "Targowisko Miejskie"
+        },
+        {
+          "key": "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie",
+          "source": "goldap-dk",
+          "town": "Gołdap",
+          "title": "„IMIĘ JEGO”",
+          "kind": "„IMIĘ JEGO” – zapraszamy na wyjątkowe kolędowanie! koncert",
+          "url": "https://dkgoldap.pl/aktualnosci/imie-jego-zapraszamy-na-wyjatkowe-koledowanie/",
+          "date": "2027-01-03",
+          "time": "19:00",
+          "place": "Konkatedra Najświętszej Maryi Panny Matki Kościoła w Gołdapi"
+        },
+        {
+          "key": "goldap-dk-malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans",
+          "source": "goldap-dk",
+          "town": "Gołdap",
+          "title": "Małomiasteczkowy Klub Filmowy",
+          "kind": "Małomiasteczkowy Klub Filmowy zaprasza na kolejny seans!",
+          "url": "https://dkgoldap.pl/aktualnosci/malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans/",
+          "date": "2027-01-13",
+          "time": "18:00",
+          "place": "Kino Kultura"
+        }
+      ]
+    }
+  },
+  "ids": {
+    "miasto-4356": "jacwieskie-eldorado",
+    "eck-wystawa-linorytow-marka-turkota-niezwykle-spotkania": "linoryty-turkot",
+    "miasto-4361": "linoryty-turkot",
+    "eck-gala-sylwestrowa2026": "gala-sylwestrowa-2026",
+    "miasto-4366": "gala-sylwestrowa-2026",
+    "eck-sylwester-miejski-w-elku": "sylwester-miejski-2026",
+    "miasto-4368": "sylwester-miejski-2026",
+    "miasto-4303": "elcka-zmarzlina-2027",
+    "mosir-elcka-zmarzlina-2027-2027": "elcka-zmarzlina-2027",
+    "eck-koncert-koled-od-serca-do-ucha-koledy-ktore-lacza-pokolenia": "koledy-od-serca-do-ucha",
+    "miasto-4359": "koledy-od-serca-do-ucha",
+    "eck-koncert-choru-gospelk-obietnica-sie-spelnila": "gospelk-2027",
+    "miasto-4362": "gospelk-2027",
+    "eck-koncert-jazz-meeting-2027-luis-nubiola-the-atlantic-collective": "jazz-meeting-nubiola",
+    "miasto-4365": "jazz-meeting-nubiola",
+    "eck-stara-nowa-pastoralka-teatr-klasyki-polskiej": "stara-nowa-pastoralka",
+    "miasto-4332": "stara-nowa-pastoralka",
+    "mosir-wystep-kabaret-smile-contra-2027": "kabaret-smile-contra",
+    "mosir-policz-sie-z-cukrzyca-wosp-2027": "policz-sie-z-cukrzyca",
+    "eck-koncert-jazz-meeting-2027-wojciech-myrczek-nowy-spiewnik-komedy": "jazz-meeting-myrczek",
+    "miasto-4367": "jazz-meeting-myrczek",
+    "eck-koncert-meskie-brzmienia": "meskie-brzmienia",
+    "eck-koncert-meskie-brzmienia-18": "meskie-brzmienia",
+    "mosir-xx-kapiel-dla-odwaznych-winter-rope-elk-2027": "kapiel-dla-odwaznych",
+    "mosir-plywanie-zimowe-2027": "plywanie-zimowe",
+    "mosir-tropem-wilczym-2027": "tropem-wilczym",
+    "eck-siesta-w-drodze-ola-jas-luiz-caracol-z-zespolem": "siesta-w-drodze",
+    "miasto-4319": "siesta-w-drodze",
+    "eck-v-miedzynarodowy-konkurs-wokalny-im-stanislawa-jopka": "konkurs-jopka",
+    "miasto-4352": "konkurs-jopka",
+    "eck-spektakl-pulapka": "eck-spektakl-pulapka",
+    "eck-spektakl-pulapka-2": "eck-spektakl-pulapka",
+    "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
+    "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej-2": "eck-kabaret-ani-mru-mru-program-pt-mniej-wiecej",
+    "kino-hokus-krolestwo-magii": "kino-hokus-krolestwo-magii",
+    "kino-powrot-klasyki-skrzypek-na-dachu": "kino-powrot-klasyki-skrzypek-na-dachu",
+    "kino-diuna-czesc-trzecia": "kino-diuna-czesc-trzecia",
+    "kino-andre-rieu-pada-snieg": "kino-andre-rieu-pada-snieg",
+    "kino-oko-na-dokument-zobaczysz-wszystko": "kino-oko-na-dokument-zobaczysz-wszystko",
+    "gizycko-gck-miejski-sylwester-2026-27-w-gizycku": "gizycko-gck-miejski-sylwester-2026-27-w-gizycku",
+    "gizycko-miejski-sylwester-2026-27-w-gizycku": "gizycko-gck-miejski-sylwester-2026-27-w-gizycku",
+    "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata": "gizycko-gck-koncert-noworoczny-quatro-cartas-muzyka-z-czterech-stron-swiata",
+    "gizycko-kino-diuna-czesc-3-napisy": "gizycko-kino-diuna-czesc-3-napisy",
+    "gizycko-kino-diuna-czesc-3-dubbing": "gizycko-kino-diuna-czesc-3-dubbing",
+    "gizycko-kino-wiedzmin": "gizycko-kino-wiedzmin",
+    "gizycko-kino-andre-rieu-pada-snieg": "gizycko-kino-andre-rieu-pada-snieg",
+    "olecko-rok-1103": "olecko-rok-1103",
+    "olecko-rok-1102": "olecko-rok-1102",
+    "olecko-rok-1095": "olecko-rok-1095",
+    "goldap-dk-powitanie-nowego-roku-2027": "goldap-dk-powitanie-nowego-roku-2027",
+    "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie": "goldap-dk-imie-jego-zapraszamy-na-wyjatkowe-koledowanie",
+    "goldap-dk-malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans": "goldap-dk-malomiasteczkowy-klub-filmowy-zaprasza-na-kolejny-seans",
+    "goldap-osir-czerwone-gitary-the-best-of-11-03-2027-hala-osir": "goldap-osir-czerwone-gitary-the-best-of-11-03-2027-hala-osir",
+    "kino-dziki-kon-dziewiec": "kino-dziki-kon-dziewiec",
+    "gizycko-gck-wielkie-koledowanie-w-gck-zapraszamy-14-stycznia": "gizycko-gck-wielkie-koledowanie-w-gck-zapraszamy-14-stycznia",
+    "eck-karnawalowa-potancowka": "eck-karnawalowa-potancowka",
+    "gizycko-kino-angry-birds-3": "gizycko-kino-angry-birds-3",
+    "gizycko-kino-jumanji-wielka-ucieczka-dubbing": "gizycko-kino-jumanji-wielka-ucieczka-dubbing",
+    "gizycko-kino-jumanji-wielka-ucieczka-napisy": "gizycko-kino-jumanji-wielka-ucieczka-napisy",
+    "gizycko-kino-narzeczony-na-niby-2": "gizycko-kino-narzeczony-na-niby-2",
+    "gizycko-kino-adam": "gizycko-kino-adam",
+    "gizycko-kino-dziki-kon-dziewiec": "gizycko-kino-dziki-kon-dziewiec",
+    "gizycko-kino-avengers-doomsday-dubbing": "gizycko-kino-avengers-doomsday-dubbing",
+    "gizycko-kino-avengers-doomsday-napisy": "gizycko-kino-avengers-doomsday-napisy",
+    "gizycko-kino-pucio-i-zima": "gizycko-kino-pucio-i-zima",
+    "olecko-rok-1108": "olecko-rok-1108",
+    "olecko-rok-1109": "olecko-rok-1109",
+    "olecko-rok-1110": "olecko-rok-1110",
+    "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02": "olecko-mosir-wodny-tor-przeszkod-na-plywalni-mosir-olecko-2027-01-02",
+    "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03": "olecko-mosir-rolkowisko-w-hali-lega-2027-01-03",
+    "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09": "olecko-mosir-i-otwarty-turniej-tenisa-stolowego-o-puchar-dyrektora-mosir-w-olecku-2027-01-09",
+    "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31": "olecko-mosir-mosir-olecko-gra-z-wosp-2027-01-31",
+    "eck-grzegorz-dolniak-stand-up-eldorado": "eck-grzegorz-dolniak-stand-up-eldorado"
+  },
+  "reported": [
+    "mosir-rajd-rowerowy-wasopad-2027|2027-11-15|brak miejsca;brak godziny",
+    "mosir-puchar-polski-w-kolarstwie-przelajowym-2027|2027-12-12 – 2027-12-13|brak miejsca;brak godziny",
+    "gizycko-zimowa-liga-halowa-gizycko-2026|2026-11-29 16:00 – 2027-03-02, Hala Sportowa SP.4|trwa wiele tygodni, ale może nie odbywać się codziennie",
+    "gizycko-noworoczne-zwiedzanie-gizycka|2027-01-01 15:00|brak miejsca",
+    "gizycko-xiv-orszak-trzech-kroli|2027-01-06 12:30|brak miejsca",
+    "olecko-mosir-tenisowe-powitanie-nowego-roku-2027-01-01|2027-01-01 16:00, Hala Lega|na stronie jest informacja o odwołaniu",
+    "olecko-mosir-otyliada-2027-xii-ogolnopolski-nocny-maraton-plywacki-2027-03-13|2027-03-13 – 2027-03-14, Hala Lega|brak godziny",
+    "goldap-osir-xxxi-bieg-jacwingow-goldap-30-31-stycznia-2027|2027-01-30 – 2027-01-31|brak miejsca;brak godziny",
+    "„Olecko Świętuje Nowy Rok 2027!”: miejsce „Targowisko Miejskie „Mój Rynek”” nie ma jeszcze pinezki na mapie"
+  ]
+}
