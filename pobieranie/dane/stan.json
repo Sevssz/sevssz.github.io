@@ -1378,15 +1378,6 @@
       "fetchedOn": "2027-01-01",
       "events": [
         {
-          "key": "gizycko-noworoczne-zwiedzanie-gizycka",
-          "source": "gizycko",
-          "town": "Giżycko",
-          "title": "Noworoczne zwiedzanie Giżycka",
-          "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
-          "date": "2027-01-01",
-          "time": "15:00"
-        },
-        {
           "key": "gizycko-zimowa-liga-halowa-gizycko-2026",
           "source": "gizycko",
           "town": "Giżycko",
@@ -1398,6 +1389,15 @@
           "endTime": "16:00",
           "place": "Hala Sportowa SP.4",
           "unsure": "trwa wiele tygodni, ale może nie odbywać się codziennie"
+        },
+        {
+          "key": "gizycko-noworoczne-zwiedzanie-gizycka",
+          "source": "gizycko",
+          "town": "Giżycko",
+          "title": "Noworoczne zwiedzanie Giżycka",
+          "url": "https://gizycko.pl/noworoczne-zwiedzanie-gizycka/",
+          "date": "2027-01-01",
+          "time": "15:00"
         },
         {
           "key": "gizycko-xiv-orszak-trzech-kroli",
