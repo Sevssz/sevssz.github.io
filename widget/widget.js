@@ -1,6 +1,6 @@
 /* Widget wydarzeń Gdzieś Tu. Wstawia ramkę w miejscu, w którym stoi ten skrypt, i dopasowuje jej wysokość. */
 (function () {
-  var NAMES = ['widok', 'motyw', 'ile', 'miejscowosc', 'kolor', 'bez-napisu'];
+  var NAMES = ['widok', 'motyw', 'ile', 'miejscowosc', 'nazwa', 'kolor', 'bez-napisu'];
   var scripts = document.querySelectorAll('script[data-gdziestu]:not([data-gotowe])');
   Array.prototype.forEach.call(scripts, function (script) {
     script.setAttribute('data-gotowe', '1');

@@ -4,4 +4,4 @@ Gotowe pliki strony https://sevssz.github.io, tworzone automatycznie z kodu apli
 
 Mapa: © OpenStreetMap, OpenMapTiles, OpenFreeMap.
 
-Wersja w katalogach `test/`, `panel/` i `widget/`: 0.11.1 (1.01.2027).
+Wersja w katalogach `test/`, `panel/` i `widget/`: 0.11.2 (1.01.2027).
